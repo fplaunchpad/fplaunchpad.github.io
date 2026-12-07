@@ -95,7 +95,7 @@
         }
       ],
       "lectures": 3,
-      "summary": "An introduction to concurrent separation logic, with examples and a glimpse of Iris."
+      "abstract": "This series of lectures covers program logics for proving that imperative programs are correct, from their classical foundations to modern tools for concurrency. We first introduce Hoare logic for reasoning about sequential programs, and show examples involving while loops. We then discuss the issues connected with aliasing in heap-manipulating programs, and present separation logic to reason about such programs. We highlight the use of the separating conjunction and frame rule, which let a proof mention only the memory a program actually touches.</p><p>We then present concurrent separation logic, which extends these ideas to shared-memory concurrency. The crucial ideas of resource invariants and ownership of memory are used to reason about concurrent programs, in particular to show that programs are free of data races. We go on to cover fractional permissions and rely-guarantee reasoning about how threads interfere with one another. We finally present some tools that support this style of reasoning. We verify some concurrent C programs using the tool VeriFast, and we also present a brief overview of Iris, a higher-order concurrent separation logic built in Rocq."
     },
     {
       "id": "ebpf",
