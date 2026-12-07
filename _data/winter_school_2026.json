@@ -37,6 +37,10 @@
       "setup": "Bring a laptop with Rocq 9.0 and the <a href=\"https://gitlab.mpi-sws.org/iris/stdpp\">stdpp library</a> installed. Participants without a laptop are welcome to pair up during the hands-on sessions.",
       "resources": [
         {
+          "label": "Rocq & Roll course page and lecture notes",
+          "url": "https://aalok-thakkar.github.io/rocq-roll.html"
+        },
+        {
           "label": "Rocq installation instructions",
           "url": "https://rocq-prover.org/install"
         },
