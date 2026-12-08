@@ -117,7 +117,14 @@
           "url": "https://people.cs.rutgers.edu/~sn624/"
         }
       ],
-      "lectures": 3
+      "lectures": 3,
+      "abstract": "How does Linux decide whether an eBPF program is safe to run in the kernel? These lectures introduce abstract interpretation through the eBPF verifier. Using intervals and a representation that tracks which bits of an integer are known, we explore how the verifier reasons about arithmetic and why an imprecise analysis can reject a safe program.",
+      "resources": [
+        {
+          "label": "Lecture slides with references (PDF)",
+          "url": "/assets/slides/ebpf-abstract-interpretation-with-references.pdf"
+        }
+      ]
     },
     {
       "id": "runtime",
