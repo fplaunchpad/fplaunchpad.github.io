@@ -182,7 +182,6 @@ projects:
       Using coding agents to find bugs in the OCaml 5 runtime, with formal proofs written by the agents to check each finding. The fixes are merged into OCaml, several of them in the runtime support for effect handlers.
     repos:
       - {name: ocaml/ocaml, url: "https://github.com/ocaml/ocaml"}
-      - {name: fplaunchpad/ocaml-audit, url: "https://github.com/fplaunchpad/ocaml-audit"}
     materials:
       - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding (IndiCS 2026 talk, written up)", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/"}
     contribute:
