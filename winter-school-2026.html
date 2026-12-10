@@ -77,7 +77,9 @@ image:
     <h2 id="modules">Modules</h2>
     <p class="school-note">Further abstracts and preparation details will be added as they are confirmed.</p>
     <div class="school-modules">
-      {% for module in school.modules %}
+      {% assign module_order = school.days | map: 'sessions' | map: 'module' | uniq %}
+      {% for module_id in module_order %}
+      {% assign module = school.modules | where: 'id', module_id | first %}
       <section class="school-module" aria-labelledby="{{ module.id }}">
         <p class="school-module-meta">Module {{ forloop.index }} · {{ module.lectures }} lectures</p>
         <h3 id="{{ module.id }}"><span class="school-swatch school-{{ module.id }}" aria-hidden="true"></span>{{ module.title | escape }}</h3>
