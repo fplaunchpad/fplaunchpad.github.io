@@ -1,0 +1,87 @@
+{%- comment -%}
+  Active projects, from _data/active_projects.yml: a GDL graph of projects and themes,
+  filterable project cards, and every output across projects grouped by output type.
+{%- endcomment -%}
+{%- assign d = site.data.active_projects -%}
+{%- assign mtypes = d.material_types -%}
+
+<h3 id="project-map">How the projects connect</h3>
+<p>Each project (left, coloured by research group) links to the themes it belongs to (right). Drag the nodes to rearrange them.</p>
+<div class="spytial-gdl" data-height="760" data-resizable>
+{% for p in d.projects %}{% assign ptype = p.group | remove: " " %}{% assign plabel = p.short | default: p.name | remove: "(" | remove: ")" | remove: ":" | remove: "*" | remove: "," %}{% for t in p.themes %}{% assign tid = t | slugify | replace: "-", "_" %}{% assign tlabel = t | remove: "(" | remove: ")" %}p_{{ p.id | replace: "-", "_" }}[{{ plabel }}]:::{{ ptype }} -> t_{{ tid }}[{{ tlabel }}]:::Theme
+{% endfor %}{% endfor %}
+@orientation(selector=_, directions=[right])
+@size(selector=Theme, width=170, height=44)
+@atomStyle(selector=Theme, textStyle(size='large'))
+@atomStyle(selector=Theme, fillStyle(color='#2a7ae2'), textStyle(color='#ffffff'))
+@atomStyle(selector=Runtimes, fillStyle(color='#fde68a'))
+@atomStyle(selector=Concurrency, fillStyle(color='#bbf7d0'))
+@atomStyle(selector=FormalMethods, fillStyle(color='#ddd6fe'))
+@atomStyle(selector=Security, fillStyle(color='#fecaca'))
+@atomStyle(selector=ESG, fillStyle(color='#a7f3d0'))
+@atomStyle(selector=Pedagogy, fillStyle(color='#bfdbfe'))
+@atomStyle(selector=Community, fillStyle(color='#e5e7eb'))
+</div>
+<noscript><p><em>The interactive graph needs JavaScript; the project list below has the same information.</em></p></noscript>
+
+<h3 id="project-list">Projects</h3>
+<p>Every project has one or more themes and one or more output types, colour-coded as below.</p>
+{% include projects-legend.html %}
+<div class="pm-filters" markdown="0">
+{%- assign dims = "themes,outputs,group,status" | split: "," -%}
+<div class="pm-filter-row" data-dim="themes"><span class="pm-label">Theme</span><button type="button" class="tag-btn is-active" data-value="all">All</button>{% for t in d.themes %}<button type="button" class="tag-btn" data-value="{{ t | slugify }}">{{ t }}</button>{% endfor %}</div>
+<div class="pm-filter-row" data-dim="outputs"><span class="pm-label">Output</span><button type="button" class="tag-btn is-active" data-value="all">All</button>{% for o in d.output_types %}<button type="button" class="tag-btn" data-value="{{ o | slugify }}">{{ o }}</button>{% endfor %}</div>
+<div class="pm-filter-row" data-dim="group"><span class="pm-label">Group</span><button type="button" class="tag-btn is-active" data-value="all">All</button>{% for g in d.groups %}<button type="button" class="tag-btn" data-value="{{ g | slugify }}">{{ g }}</button>{% endfor %}</div>
+<div class="pm-filter-row" data-dim="status"><span class="pm-label">Status</span><button type="button" class="tag-btn is-active" data-value="all">All</button><button type="button" class="tag-btn" data-value="active">Active</button><button type="button" class="tag-btn" data-value="planned">Planned</button><button type="button" class="tag-btn" data-value="paused">Paused</button></div>
+<p class="pm-count" aria-live="polite"></p>
+</div>
+<div class="pm-cards">
+{% for p in d.projects %}<article class="pm-card" id="proj-{{ p.id }}" data-themes="{% for t in p.themes %}{{ t | slugify }} {% endfor %}" data-outputs="{% for o in p.outputs %}{{ o | slugify }} {% endfor %}" data-group="{{ p.group | slugify }}" data-status="{{ p.status }}"><h4 class="pm-card-title"><a href="#proj-{{ p.id }}">{{ p.name }}</a></h4><p class="pm-summary">{{ p.summary }}</p>{% include project-meta.html id=p.id show_group=true %}</article>
+{% endfor %}</div>
+
+<h3 id="by-output">Everything by output type</h3>
+<p>Papers, talks, courses and code across all the projects above, grouped by output type.</p>
+{%- assign seen = "|" -%}
+{% for o in d.output_types %}
+<h4 id="output-{{ o | slugify }}">{{ o }}</h4>
+<ul class="pm-output-list">
+{%- if o == "Code" -%}{%- for p in d.projects -%}{%- for r in p.repos -%}{%- capture key -%}|{{ r.url }}|{%- endcapture -%}{%- unless seen contains key -%}{%- assign seen = seen | append: r.url | append: "|" -%}<li><a href="{{ r.url }}">{{ r.name }}</a> <span class="pm-from">· <a href="#proj-{{ p.id }}">{{ p.name }}</a></span></li>{%- endunless -%}{%- endfor -%}{%- endfor -%}{%- endif -%}
+{%- for p in d.projects -%}{%- for m in p.materials -%}{%- assign mt = mtypes[m.type] -%}{%- if mt.output == o and m.type != "docs" -%}{%- capture key -%}|{{ m.url }}|{%- endcapture -%}{%- unless seen contains key -%}{%- assign seen = seen | append: m.url | append: "|" -%}<li>{{ mt.icon }} <a href="{{ m.url }}">{{ m.title }}</a> <span class="pm-from">· {{ mt.label }} · <a href="#proj-{{ p.id }}">{{ p.name }}</a></span></li>{%- endunless -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- if o == "Fellowships and Mentorship" -%}{%- for p in d.projects -%}{%- if p.outputs contains o -%}<li><a href="#proj-{{ p.id }}">{{ p.name }}</a></li>{%- endif -%}{%- endfor -%}{%- endif -%}
+</ul>
+{% endfor %}
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/spytial-gdl/src/auto.js"></script>
+<script>
+(function () {
+  var rows = document.querySelectorAll('.pm-filter-row');
+  var cards = document.querySelectorAll('.pm-card');
+  var count = document.querySelector('.pm-count');
+  var sel = {};
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = Object.keys(sel).every(function (dim) {
+        var v = sel[dim];
+        if (!v || v === 'all') return true;
+        return (' ' + (c.getAttribute('data-' + dim) || '') + ' ').indexOf(' ' + v + ' ') !== -1;
+      });
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    if (count) count.textContent = shown + ' of ' + cards.length + ' projects';
+  }
+  rows.forEach(function (row) {
+    var dim = row.getAttribute('data-dim');
+    row.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      row.querySelectorAll('button').forEach(function (x) { x.classList.remove('is-active'); x.setAttribute('aria-pressed', 'false'); });
+      b.classList.add('is-active'); b.setAttribute('aria-pressed', 'true');
+      sel[dim] = b.getAttribute('data-value');
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
