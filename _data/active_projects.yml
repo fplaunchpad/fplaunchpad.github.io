@@ -24,7 +24,7 @@ catalogue: /projects-preview/
 
 themes: [Research, Development (Open Source), Applications, Education and Training, Community and Mentorship]
 output_types: [Code, Publications, Events, Courses, Fellowships and Mentorship]
-groups: [Runtimes, Concurrency, Formal Methods, Security, ESG, Pedagogy, Community]
+groups: [Runtimes, Concurrency, Formal Methods, Security, Social Good, Pedagogy, Community]
 
 # Colour code used everywhere a theme or output type is shown: themes are filled chips,
 # output types are outlined chips.
@@ -179,7 +179,7 @@ projects:
     people:
       - {name: KC Sivaramakrishnan, role: Faculty, url: "https://kcsrk.info"}
     summary: >-
-      Coding agents, kept honest by formal proofs they write themselves, hunting for bugs in the OCaml 5 runtime; the fixes go upstream as OCaml pull requests, several in the runtime support for effect handlers.
+      Using coding agents to find bugs in the OCaml 5 runtime, with formal proofs written by the agents to check each finding. The fixes are merged into OCaml, several of them in the runtime support for effect handlers.
     repos:
       - {name: ocaml/ocaml, url: "https://github.com/ocaml/ocaml"}
     materials:
@@ -356,7 +356,7 @@ projects:
       - {name: Vipul Cariappa, role: Fellow, url: "https://vipulcariappa.xyz/"}
       - {name: Nandha Gopi Krishna N, role: BTech student (UGRC), url: "https://github.com/nandhagk"}
     summary: >-
-      If agents write compilers, how do we trust them? Verified compilers synthesised from a language's formal semantics, with an SMT check per grammar rule and a Lean proof that checked translations compose; a C-to-WebAssembly compiler written with Claude has been verified this way. Related work translates OCaml into Hax and Aeneas.
+      Verified compilers synthesised from a language's formal semantics, with an SMT check per grammar rule and a Lean proof that checked translations compose; a C-to-WebAssembly compiler written with Claude has been verified this way. Related work translates OCaml into Hax and Aeneas.
     repos:
       - {name: fplaunchpad/sail-tara, url: "https://github.com/fplaunchpad/sail-tara"}
       - {name: nandhagk/argent, url: "https://github.com/nandhagk/argent"}
@@ -527,7 +527,7 @@ projects:
   - id: corestack-reliability
     name: "CoRE Stack: types, tests and sanity checks"
     short: "CoRE Stack reliability"
-    group: ESG
+    group: Social Good
     themes: [Applications, Development (Open Source)]
     outputs: [Code]
     status: active
@@ -558,7 +558,7 @@ projects:
   - id: corestack-features
     name: "CoRE Stack: new features"
     short: "CoRE Stack features"
-    group: ESG
+    group: Social Good
     themes: [Applications, Development (Open Source)]
     outputs: [Code]
     status: active
@@ -583,7 +583,7 @@ projects:
   - id: tessera
     name: Geospatial embeddings (TESSERA)
     short: "TESSERA"
-    group: ESG
+    group: Social Good
     themes: [Applications, Research]
     outputs: [Code]
     status: active
