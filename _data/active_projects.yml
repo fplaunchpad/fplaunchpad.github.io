@@ -68,8 +68,7 @@ projects:
       - {name: Sheera Shamsu, role: Research Staff, url: "https://in.linkedin.com/in/sheera-shamsu-70377522"}
       - {name: Akhil Tulluri, role: Research Staff, url: "https://tulluri.me/"}
     summary: >-
-      A garbage collector for OCaml written in F* and Pulse, with machine-checked proofs, running inside the real OCaml runtime.
-      It now collects incrementally, with end-to-end proofs about whole collection cycles; current work covers more language features, a verified page allocator, parallel collection and closing the performance gap with stock OCaml.
+      A garbage collector for OCaml written in F* and Pulse, with machine-checked proofs, running inside the real OCaml runtime. It is now generational and incremental, with an OCaml 5-style page allocator. Plug-and-play proofs, for any allocator or collector part that meets its contract, are under review. Work in progress includes support for weak references and ephemerons, a pacing theorem, and closing the performance gap with stock OCaml.
     repos:
       - {name: FStarLang/pulse-verified-gc, url: "https://github.com/FStarLang/pulse-verified-gc"}
       - {name: fplaunchpad/verified_ocaml_gc, url: "https://github.com/fplaunchpad/verified_ocaml_gc"}
@@ -82,8 +81,8 @@ projects:
       - {type: docs, title: "Pulse tutorial", url: "https://fstar-lang.org/tutorial/book/pulse/pulse.html"}
       - {type: docs, title: "pulse-verified-gc README", url: "https://github.com/FStarLang/pulse-verified-gc#readme"}
     contribute:
-      - {title: "PR #40: faster marking without a full-heap rescan (proved)", url: "https://github.com/FStarLang/pulse-verified-gc/pull/40"}
-      - {title: "PR #54: OCaml 5-style page allocator, proved and extracted to C", url: "https://github.com/FStarLang/pulse-verified-gc/pull/54"}
+      - {title: "PR #66: plug-and-play verified GC, with end-to-end theorems for any part that meets its contract (in review)", url: "https://github.com/FStarLang/pulse-verified-gc/pull/66"}
+      - {title: "PR #67: observational equivalence against recorded program events (in review)", url: "https://github.com/FStarLang/pulse-verified-gc/pull/67"}
 
   - id: ocaml-mmtk
     name: OCaml on MMTk
@@ -101,6 +100,7 @@ projects:
     repos:
       - {name: fplaunchpad/ocaml-mmtk, url: "https://github.com/fplaunchpad/ocaml-mmtk"}
       - {name: fplaunchpad/mmtk-core, url: "https://github.com/fplaunchpad/mmtk-core"}
+      - {name: fplaunchpad/mmtk-ocaml, url: "https://github.com/fplaunchpad/mmtk-ocaml"}
     materials:
       - {type: video, title: "IICT 2026 talk: OCaml-MMTk: Porting OCaml to the MMTk Garbage Collection Framework", url: "https://www.youtube.com/watch?v=VdUT4RxRBPY"}
       - {type: docs, title: "RESEARCH_QUESTIONS.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/RESEARCH_QUESTIONS.md"}
@@ -182,6 +182,7 @@ projects:
       Using coding agents to find bugs in the OCaml 5 runtime, with formal proofs written by the agents to check each finding. The fixes are merged into OCaml, several of them in the runtime support for effect handlers.
     repos:
       - {name: ocaml/ocaml, url: "https://github.com/ocaml/ocaml"}
+      - {name: fplaunchpad/ocaml-audit, url: "https://github.com/fplaunchpad/ocaml-audit"}
     materials:
       - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding (IndiCS 2026 talk, written up)", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/"}
     contribute:
@@ -333,6 +334,8 @@ projects:
     repos:
       - {name: fplaunchpad/ebpf_gen, url: "https://github.com/fplaunchpad/ebpf_gen"}
       - {name: spai006/fstar-to-ebpf, url: "https://github.com/spai006/fstar-to-ebpf"}
+      - {name: fplaunchpad/prevail-signed, url: "https://github.com/fplaunchpad/prevail-signed"}
+      - {name: fplaunchpad/verifier-study, url: "https://github.com/fplaunchpad/verifier-study"}
     materials:
       - {type: talk, title: "Seminar: Making Sense of eBPF", url: "/updates/#talk-making-sense-of-ebpf"}
       - {type: talk, title: "IndiaFOSS 2026: PythonBPF, now with loops, custom funcs, and more maps", url: "https://fossunited.org/c/indiafoss/2026/cfp/299lpkmuqh"}
@@ -358,6 +361,7 @@ projects:
     summary: >-
       Verified compilers synthesised from a language's formal semantics, with an SMT check per grammar rule and a Lean proof that checked translations compose; a C-to-WebAssembly compiler written with Claude has been verified this way. Related work translates OCaml into Hax and Aeneas.
     repos:
+      - {name: fplaunchpad/compsynth, url: "https://github.com/fplaunchpad/compsynth"}
       - {name: fplaunchpad/sail-tara, url: "https://github.com/fplaunchpad/sail-tara"}
       - {name: nandhagk/argent, url: "https://github.com/nandhagk/argent"}
     materials:
@@ -475,6 +479,8 @@ projects:
     repos:
       - {name: fplaunchpad/FIDES-Docker, url: "https://github.com/fplaunchpad/FIDES-Docker"}
       - {name: fplaunchpad/ocaml-fides, url: "https://github.com/fplaunchpad/ocaml-fides/tree/fides-5.4.1"}
+      - {name: fplaunchpad/fides-sanitizer, url: "https://github.com/fplaunchpad/fides-sanitizer"}
+      - {name: fplaunchpad/fides_formalisation, url: "https://github.com/fplaunchpad/fides_formalisation"}
     materials:
       - {type: paper, title: "FIDES: End-to-end Compartments for Mixed-language Systems (AsiaCCS 2026)", url: "https://kcsrk.info/papers/fides_asiaccs_2026.pdf"}
       - {type: blog, title: "FP Launchpad update, Mixed-language security", url: "/blog/2026-09-fp-launchpad-update/"}
@@ -595,6 +601,7 @@ projects:
     repos:
       - {name: ucam-eo/geotessera, url: "https://github.com/ucam-eo/geotessera"}
       - {name: fplaunchpad/x-ocaml, url: "https://github.com/fplaunchpad/x-ocaml"}
+      - {name: fplaunchpad/tessera-interactive-map, url: "https://github.com/fplaunchpad/tessera-interactive-map"}
     materials:
       - {type: blog, title: "TESSERA wins the OpenUK software of the year award", url: "https://anil.recoil.org/notes/openuk-tessera-award"}
       - {type: docs, title: "geotessera examples", url: "https://github.com/ucam-eo/geotessera-examples"}
@@ -638,9 +645,12 @@ projects:
     people:
       - {name: KC Sivaramakrishnan, role: Faculty, url: "https://kcsrk.info"}
     summary: >-
-      IIT Madras courses whose material is open (Programs and Proofs, Concurrent Programming), regular internal seminars, and the Programming Languages Winter School, 7 to 11 December 2026.
+      IIT Madras courses whose material is open (Programs and Proofs, Concurrent Programming, Compiler Design), regular internal seminars, and the Programming Languages Winter School, 7 to 11 December 2026.
     repos:
       - {name: fplaunchpad/cs6868_s26, url: "https://github.com/fplaunchpad/cs6868_s26"}
+      - {name: fplaunchpad/cs6225_s25_iitm, url: "https://github.com/fplaunchpad/cs6225_s25_iitm"}
+      - {name: fplaunchpad/cs3300_m26, url: "https://github.com/fplaunchpad/cs3300_m26"}
+      - {name: fplaunchpad/training, url: "https://github.com/fplaunchpad/training"}
     materials:
       - {type: course, title: "CS6225 Programs and Proofs lectures", url: "https://youtube.com/playlist?list=PLt0HgEXFOHdkfd7phdKKmTIuwHEvPX0qb"}
       - {type: course, title: "CS6868 Concurrent Programming course site", url: "/cs6868_s26/"}
@@ -663,6 +673,8 @@ projects:
       Hands-on OCaml workshops built on the course book, first run at IndiaFOSS 2026. Paused for now; the material is open for reuse.
     repos:
       - {name: fplaunchpad/indiafoss-2026-ocaml-workshop, url: "https://github.com/fplaunchpad/indiafoss-2026-ocaml-workshop"}
+      - {name: fplaunchpad/learn-ocaml-workshop-2026, url: "https://github.com/fplaunchpad/learn-ocaml-workshop-2026"}
+      - {name: fplaunchpad/IndiaFOSS_OCaml_workshop_2026, url: "https://github.com/fplaunchpad/IndiaFOSS_OCaml_workshop_2026"}
     materials:
       - {type: course, title: "Fun and Profit with OCaml (live workshop)", url: "/indiafoss-2026-ocaml-workshop/"}
       - {type: blog, title: "Community post, workshop section", url: "/blog/2026-11-fp-launchpad-in-the-community/#the-workshop"}
