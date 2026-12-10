@@ -283,6 +283,7 @@ projects:
       - {name: fplaunchpad/sal, url: "https://github.com/fplaunchpad/sal"}
       - {name: fplaunchpad/neem, url: "https://github.com/fplaunchpad/neem"}
       - {name: fplaunchpad/peepul, url: "https://github.com/fplaunchpad/peepul"}
+      - {name: fplaunchpad/Sal_paper, url: "https://github.com/fplaunchpad/Sal_paper"}
     materials:
       - {type: paper, title: "Sal: Multi-modal Verification of Replicated Data Types (PaPoC 2026)", url: "https://kcsrk.info/papers/sal_jan26.pdf"}
       - {type: explainer, title: "Sal explainer and playgrounds", url: "/sal/"}
@@ -472,7 +473,7 @@ projects:
     volunteers: true
     people:
       - {name: Sai Venkata Krishnan, role: PhD student, url: "https://saivk.github.io/"}
-      - {name: Prakhand Patel, role: MTech student, url: "https://www.linkedin.com/in/prakhand-patel/"}
+      - {name: Prakhand Patel, role: MTech student, url: "https://www.linkedin.com/in/prakhand"}
       - {name: Dhruv, role: Fellow, url: "https://github.com/ButteryPaws"}
     summary: >-
       Hardware compartments on the Shakti RISC-V processor that keep a memory error in an OCaml program's C code from reaching OCaml's data. Current work protects global and static data, builds a sanitizer for the OCaml-C interface, and formalises the security guarantees.
