@@ -1,0 +1,3 @@
+{%- comment -%}Colour key for themes and output types, from _data/active_projects.yml. Usage: {% include projects-legend.html %}{%- endcomment -%}
+{%- assign d = site.data.active_projects -%}
+<div class="pm-legend" markdown="0"><div class="pm-legend-row"><span class="pm-label">Themes</span>{% for t in d.themes %}{% include pm-theme-chip.html t=t %}{% endfor %}</div><div class="pm-legend-row"><span class="pm-label">Output types</span>{% for o in d.output_types %}{% include pm-output-chip.html o=o %}{% endfor %}</div></div>
