@@ -36,7 +36,7 @@
 <p class="pm-count" aria-live="polite"></p>
 </div>
 <div class="pm-cards">
-{% for p in d.projects %}<article class="pm-card" id="proj-{{ p.id }}" data-themes="{% for t in p.themes %}{{ t | slugify }} {% endfor %}" data-outputs="{% for o in p.outputs %}{{ o | slugify }} {% endfor %}" data-group="{{ p.group | slugify }}" data-status="{{ p.status }}"><h4 class="pm-card-title"><a href="#proj-{{ p.id }}">{{ p.name }}</a></h4><p class="pm-summary">{{ p.summary }}</p>{% include project-meta.html id=p.id %}</article>
+{% for p in d.projects %}<article class="pm-card" id="proj-{{ p.id }}" data-themes="{% for t in p.themes %}{{ t | slugify }} {% endfor %}" data-outputs="{% for o in p.outputs %}{{ o | slugify }} {% endfor %}" data-group="{{ p.group | slugify }}" data-status="{{ p.status }}"><h4 class="pm-card-title"><a href="#proj-{{ p.id }}">{{ p.name }}</a></h4><p class="pm-summary">{{ p.summary }}</p>{% include project-meta.html id=p.id show_group=true %}</article>
 {% endfor %}</div>
 
 <h3 id="by-output">Everything by output type</h3>

@@ -23,7 +23,7 @@ Volunteers who fill in the [contributor interest form](https://fplaunchpad.org/w
 
 ## How it fits together
 
-Every project has one or more of five themes, and produces one or more of five types of output. The tags under each project below use this colour code, along with the research group that meets weekly about it, and a label if the project is planned or paused.
+Every project has one or more of five themes, and produces one or more of five types of output. The tags under each project below use this colour code, with a label if the project is planned or paused.
 
 {% include projects-legend.html %}
 
