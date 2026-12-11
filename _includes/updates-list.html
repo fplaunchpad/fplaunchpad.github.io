@@ -126,6 +126,7 @@
         <h3 class="update-title">{% if event.link %}<a href="{% if event.link contains '://' %}{{ event.link }}{% else %}{{ event.link | relative_url }}{% endif %}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</h3>
         <p class="update-meta">{{ event.location }}</p>
         {%- if event.summary %}<p class="update-summary">{{ event.summary }}</p>{% endif %}
+        {%- if event.posted %}<p class="update-posted">Posted {{ event.posted | date: "%-d %b %Y" }}</p>{% endif %}
         {%- if event.video or event.links %}
         <div class="update-links">
           {%- if event.video %}<a href="{{ event.video }}" target="_blank">Videos</a>{% endif %}
