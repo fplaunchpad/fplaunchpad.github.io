@@ -13,7 +13,7 @@ blurb: >-
   pipelines for climate data, and our teaching and community work.
 ---
 
-*[Sanjay: opening in your voice. Who this post is for, and why FP Launchpad takes volunteer contributors.]*
+Through recent events like the currently running [PL Winter School](/winter-school-2026/) and our [outreach activities](/blog/2026-11-fp-launchpad-in-the-community/) earlier this year, we've met many people enthusiastic about participating in our activities. In this blog post we do a whirlwind tour with many references and links to understand more about them. Find out what interests you and get in touch!
 
 FP Launchpad works on runtimes, compilers and security mechanisms whose behaviour can be proved, and teaches and builds a community around functional programming. This post describes each project, what the team is working on now, and where a newcomer can start.
 
@@ -199,7 +199,7 @@ Two teaching projects are paused for now, with their material open for reuse: th
 
 ## Community and mentorship
 
-*[Sanjay: community and mentorship in your voice; see the [community post](/blog/2026-11-fp-launchpad-in-the-community/) for the events.]*
+As mentioned in our [charter](/charter/), we are interested in growing the community of technologists and open source contributors in our areas of interest.
 
 {% include project-meta.html id="fellowship" full=true %}
 
@@ -207,7 +207,9 @@ Two teaching projects are paused for now, with their material open for reuse: th
 
 {% include project-meta.html id="events-outreach" full=true %}
 
-Undergraduates at IIT Madras also do research projects with us: Madan's agent harness and Nandha's verified compilers above are two of them.
+### Internships
+
+Six students interned with us in summer 2026: Anubhav Paul formalised school arithmetic in Lean, S Naveen added a biodiversity layer to CoRE Stack, Harisankar Binod built a tombstone-free replicated growable array, V Krishnan implemented cryptographic primitives in OxCaml, Zeeshan model-checked lock-free data structures with DSCheck, and Chaitanya Agarwal gave a two-part introduction to separation logic. [What the Interns Built This Summer](/blog/what-the-interns-built/) describes their work. Anirudh Sudhir and Somnath Pai are interning with us now, on cryptography in OxCaml and F\* to eBPF, and undergraduates at IIT Madras also do research projects with us, such as Madan's agent harness and Nandha's verified compilers above.
 
 ## Getting involved
 
