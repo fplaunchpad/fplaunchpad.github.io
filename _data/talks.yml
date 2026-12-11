@@ -21,12 +21,13 @@ talks:
     venue: SSB 233, CSE, IIT Madras
     venue_type: internal
 
-  - title: "Vibecoded correct compilers"
+  - title: "An Approach to Vibecoding a Verified Compiler"
     speaker: Nandha Gopi Krishna N
     designation: BTech student, IIT Madras
     date: 2026-10-16
     venue: CS15, CSE, IIT Madras
     venue_type: internal
+    slides: /assets/talks/nandha-gopi-krishna-vibecoding-verified-compiler.pdf
 
   - title: "ocaml-mmtk: Porting OCaml to the MMTk Garbage Collector"
     speaker: Pragyansh Chaturvedi
