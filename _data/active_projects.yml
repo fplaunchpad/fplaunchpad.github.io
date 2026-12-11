@@ -422,6 +422,8 @@ projects:
       - {type: blog, title: "Anil Madhavapeddy, Was software just always too complex for humans?", url: "https://anil.recoil.org/notes/software-too-complex-for-humans"}
       - {type: paper, title: "Steps towards an Ecology for the Internet", url: "https://anil.recoil.org/papers/2025-internet-ecology.pdf"}
       - {type: docs, title: "RFC 9293: Transmission Control Protocol", url: "https://www.rfc-editor.org/rfc/rfc9293"}
+      - {type: paper, title: "Protocols to Code: Formal Verification of a Secure Next-Generation Internet Router (SCION, ETH Zurich)", url: "https://pm.inf.ethz.ch/publications/PereiraEA25.pdf"}
+      - {type: docs, title: "ETH Zurich Network Security Group: SCION research", url: "https://netsec.ethz.ch/research/"}
     contribute: []
 
   - id: types-llm-agents

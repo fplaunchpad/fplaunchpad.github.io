@@ -79,15 +79,11 @@ These projects build model checkers and proofs for concurrent and distributed pr
 
 [Reagents](https://aturon.github.io/academic/reagents.pdf) are composable lock-free operations: small atomic steps that can be combined into larger ones that still take effect atomically. [Durwasa Chakraborty](https://durwasa-chakraborty.github.io) (PhD student) and [Vimala Soundarapandian](https://sites.google.com/view/vimala90/) (Research Scientist) are building them up in layers and proving them correct against an operational semantics in Lean. The proof for pessimistic locking is complete; the proof for optimistic locking, which needs a stronger invariant, is in progress, with [Emmadisetty Sai Shervan](https://github.com/shervan0714) and [Krutarth Patel](https://github.com/kuku929) recently joining the work.
 
-*[Sanjay: confirm before publishing. Krutarth is using Lean models as test oracles for OCaml libraries, and found a bug in `Eio.Stream` this way.]*
-
 {% include project-meta.html id="lock-free-stm" %}
 
 ### Replicated data types
 
 Replicated data types let copies of data on different machines change independently and merge later, as in collaborative editors. The copies must converge, and the merged result must also preserve what the application intends. [Nitish Yadav](https://yadavnitishyn.github.io/NitishYadavWebpage/) (PhD student), with Vimala, KC and [Kartik Nagar](https://kartiknagar.github.io), builds model checkers that explore every way replicas can interleave, and has moved from operation-based to state-based CRDTs. Sal combines automated proofs in Lean with testing and visual counterexamples, and has verified collaborative editing algorithms such as RGA and Peritext; Vimala is restructuring its proofs into reusable modules.
-
-*[Sanjay: confirm whether to mention the PLDI 2027 submission; PLDI review is double-blind.]*
 
 {% include project-meta.html id="rdt-model-checking" %}
 
@@ -96,8 +92,6 @@ Replicated data types let copies of data on different machines change independen
 ### LLM inference on CPU
 
 Running large language models on CPUs is limited by memory bandwidth, much of which goes to the key-value cache, and [Aadi Srivastava](https://in.linkedin.com/in/aadi-srivastava) (BTech student) is studying how to compress that cache.
-
-*[Sanjay: check current status with Aadi before publishing.]*
 
 {% include project-meta.html id="llm-inference-cpu" %}
 
