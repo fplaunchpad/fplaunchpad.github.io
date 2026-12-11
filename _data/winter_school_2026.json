@@ -101,6 +101,10 @@
         {
           "label": "Lecture 2 slides (PDF)",
           "url": "/assets/slides/security-protocols-lecture-2.pdf"
+        },
+        {
+          "label": "Lecture 3 slides (PDF)",
+          "url": "/assets/slides/security-protocols-lecture-3.pdf"
         }
       ]
     },
