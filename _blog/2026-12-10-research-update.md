@@ -15,17 +15,7 @@ blurb: >-
 
 Through recent events like the currently running [PL Winter School](/winter-school-2026/) and our [outreach activities](/blog/2026-11-fp-launchpad-in-the-community/) earlier this year, we've met many people enthusiastic about participating in our activities. In this blog post we do a whirlwind tour with many references and links to understand more about them. Find out what interests you and get in touch!
 
-FP Launchpad works on runtimes, compilers and security mechanisms whose behaviour can be proved, and teaches and builds a community around functional programming. This post describes each project, what the team is working on now, and where a newcomer can start.
-
-Volunteers who fill in the [contributor interest form](https://fplaunchpad.org/work-with-us/) are matched to one or two projects based on their background, and work with the team on our [Zulip](https://fplaunchpad.zulipchat.com/join/xc4hb7eprn2xidfgpkamor5q/) by forking the project's repository and opening pull requests. The [volunteers page](https://github.com/fplaunchpad/public_docs/blob/main/volunteers.md) lists the projects open to volunteers, and the [Active projects](/projects-preview/) page lets you filter every project by theme, output type, research group and status, or browse [everything by output type](/projects-preview/#by-output), such as all papers or all talks.
-
-<p style="font-size:0.9em;color:#666;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:0.5em 0;margin:1.2em 0;"><strong>In this post:</strong> <a href="#how-it-fits-together">Overview</a> · <a href="#runtimes-and-memory-management">Runtimes</a> · <a href="#concurrency-and-replicated-data">Concurrency</a> · <a href="#formal-methods">Formal methods</a> · <a href="#security">Security</a> · <a href="#social-good">Social good</a> · <a href="#education-and-training">Education and training</a> · <a href="#community-and-mentorship">Community and mentorship</a> · <a href="#getting-involved">Getting involved</a></p>
-
-## How it fits together
-
-Every project has one or more of five themes, and produces one or more of five types of output. The tags under each project below use this colour code, with a label if the project is planned or paused.
-
-{% include projects-legend.html %}
+<p style="font-size:0.9em;color:#666;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:0.5em 0;margin:1.2em 0;"><strong>In this post:</strong> <a href="#runtimes-and-memory-management">Runtimes</a> · <a href="#concurrency-and-replicated-data">Concurrency</a> · <a href="#formal-methods">Formal methods</a> · <a href="#security">Security</a> · <a href="#social-good">Social good</a> · <a href="#education-and-training">Education and training</a> · <a href="#community-and-mentorship">Community and mentorship</a> · <a href="#getting-involved">Getting involved</a></p>
 
 ## Runtimes and memory management
 
@@ -199,17 +189,10 @@ As mentioned in our [charter](/charter/), we are interested in growing the commu
 
 ### Internships
 
-Six students interned with us in summer 2026: Anubhav Paul formalised school arithmetic in Lean, S Naveen added a biodiversity layer to CoRE Stack, Harisankar Binod built a tombstone-free replicated growable array, V Krishnan implemented cryptographic primitives in OxCaml, Zeeshan model-checked lock-free data structures with DSCheck, and Chaitanya Agarwal gave a two-part introduction to separation logic. [What the Interns Built This Summer](/blog/what-the-interns-built/) describes their work. Anirudh Sudhir and Somnath Pai are interning with us now, on cryptography in OxCaml and F\* to eBPF, and undergraduates at IIT Madras also do research projects with us, such as Madan's agent harness and Nandha's verified compilers above.
+We take on students as interns in the summer or sometimes during the semester, either in person or remote, sometimes exchange students. Write to [contact@fplaunchpad.org](mailto:contact@fplaunchpad.org).
+
+[What the Interns Built This Summer](/blog/what-the-interns-built/) describes the work of our six summer 2026 interns, and Anirudh Sudhir and Somnath Pai are interning with us now.
 
 ## Getting involved
 
-When a project finds a bug or needs a feature in a tool it depends on, we contribute the fix to that tool's own repository.
-
-- **OCaml.** KC's runtime fixes, and fixes from Durwasa ([#15274](https://github.com/ocaml/ocaml/pull/15274)), Dhruv ([#15270](https://github.com/ocaml/ocaml/pull/15270)), Anirudh ([#15394](https://github.com/ocaml/ocaml/pull/15394)) and [Koushik Sri](https://github.com/srikoushik) (External collaborator, [#15440](https://github.com/ocaml/ocaml/pull/15440)), have been merged into the compiler and runtime, and Navaneeth's [automatic compaction](https://github.com/ocaml/ocaml/pull/15228) work came out of the benchmarking project.
-- **The Linux kernel.** Pragyansh's [patch](https://lore.kernel.org/bpf/20261208070905.128385-1-r41k0u@ubuntu.com/T/) for the BPF bug found by the eBPF project.
-- **CoRE Stack.** Tests, types, sanity checks and fixes, described under [Social good](#social-good).
-- **Our own libraries and tools,** such as the collectors, [Sal](https://github.com/fplaunchpad/sal), [reagents_core](https://github.com/fplaunchpad/reagents_core) and the [ocaml-bench](https://github.com/ocaml-bench) suites, are open for contributions.
-
-The [Code section of the projects page](/projects-preview/#output-code) lists every repository across projects in one place.
-
-To contribute, fill in the [contributor interest form](https://fplaunchpad.org/work-with-us/), join our [Zulip](https://fplaunchpad.zulipchat.com/join/xc4hb7eprn2xidfgpkamor5q/), and look through the [volunteers page](https://github.com/fplaunchpad/public_docs/blob/main/volunteers.md) or the [Active projects](/projects-preview/) page for each project's repositories, reading list and starter issues, and write to [contact@fplaunchpad.org](mailto:contact@fplaunchpad.org) with any questions.
+To contribute, fill in the [contributor interest form](https://fplaunchpad.org/work-with-us/), join our [Zulip](https://fplaunchpad.zulipchat.com/join/xc4hb7eprn2xidfgpkamor5q/), and look through the [volunteers page](https://github.com/fplaunchpad/public_docs/blob/main/volunteers.md) for each project's repositories, reading list and starter issues, and write to [contact@fplaunchpad.org](mailto:contact@fplaunchpad.org) with any questions.
