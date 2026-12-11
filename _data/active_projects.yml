@@ -89,7 +89,7 @@ projects:
     short: "MMTk"
     group: Runtimes
     themes: [Research, Development (Open Source)]
-    outputs: [Code, Publications, Events]
+    outputs: [Code, Events]
     status: active
     volunteers: true
     people:
@@ -99,19 +99,14 @@ projects:
       Its OCaml-like collector, Bactrian, matches stock OCaml on most benchmarks; current work is parallel marking, an adaptive nursery and a cheaper write barrier.
     repos:
       - {name: fplaunchpad/ocaml-mmtk, url: "https://github.com/fplaunchpad/ocaml-mmtk"}
-      - {name: fplaunchpad/mmtk-core, url: "https://github.com/fplaunchpad/mmtk-core"}
-      - {name: fplaunchpad/mmtk-ocaml, url: "https://github.com/fplaunchpad/mmtk-ocaml"}
+      - {name: fplaunchpad/mmtk-core (0.32-ocaml branch), url: "https://github.com/fplaunchpad/mmtk-core/tree/0.32-ocaml"}
     materials:
       - {type: video, title: "IICT 2026 talk: OCaml-MMTk: Porting OCaml to the MMTk Garbage Collection Framework", url: "https://www.youtube.com/watch?v=VdUT4RxRBPY", ours: true}
-      - {type: docs, title: "RESEARCH_QUESTIONS.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/RESEARCH_QUESTIONS.md"}
+      - {type: talk, title: "PACE Lab talk: ocaml-mmtk: Porting OCaml to the MMTk Garbage Collector", url: "https://main.d1iq1oyjdrwqfn.amplifyapp.com/talks/2026-oct-01-talk-1/", ours: true}
       - {type: docs, title: "RESULTS.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/RESULTS.md"}
       - {type: docs, title: "ROADMAP.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/ROADMAP.md"}
       - {type: docs, title: "BACTRIAN.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/gc/mmtk/BACTRIAN.md"}
-      - {type: docs, title: "MMTk porting guide", url: "https://docs.mmtk.io/portingguide/prefix.html"}
-      - {type: paper, title: "Retrofitting Parallelism onto OCaml (ICFP 2020)", url: "https://arxiv.org/pdf/2004.11663", ours: true}
       - {type: docs, title: "PERFORMANCE.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/PERFORMANCE.md"}
-      - {type: docs, title: "SCALABILITY.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/SCALABILITY.md"}
-      - {type: docs, title: "fork-handoff.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/fork-handoff.md"}
       - {type: docs, title: "FAQ.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/gc/mmtk/FAQ.md"}
     contribute:
       - {title: "Open and recent pull requests", url: "https://github.com/fplaunchpad/ocaml-mmtk/pulls?q=is%3Apr"}
@@ -339,14 +334,14 @@ projects:
       - {name: fplaunchpad/verifier-study, url: "https://github.com/fplaunchpad/verifier-study"}
     materials:
       - {type: talk, title: "Seminar: Making Sense of eBPF", url: "/updates/#talk-making-sense-of-ebpf", ours: true}
-      - {type: talk, title: "IndiaFOSS 2026: PythonBPF, now with loops, custom funcs, and more maps", url: "https://fossunited.org/c/indiafoss/2026/cfp/299lpkmuqh", ours: true}
+      - {type: docs, title: "Kernel BPF bug report (container escape)", url: "https://lore.kernel.org/bpf/axPUDKyHAFXUXdp_@x1c/T/", ours: true}
+      - {type: docs, title: "Kernel BPF patch fixing it", url: "https://lore.kernel.org/bpf/20261208070905.128385-1-r41k0u@ubuntu.com/T/", ours: true}
       - {type: docs, title: "Keel IR specification", url: "https://github.com/fplaunchpad/ebpf_gen/blob/main/ir/SPEC.md"}
       - {type: docs, title: "F* walkthrough and constraints", url: "https://github.com/fplaunchpad/ebpf_gen/tree/main/fstar"}
       - {type: docs, title: "Linux kernel BPF verifier documentation", url: "https://docs.kernel.org/bpf/verifier.html"}
       - {type: paper, title: "Necula, Oracle-based checking of untrusted software (POPL 2001)", url: "https://people.eecs.berkeley.edu/~necula/Papers/oracle_popl01.pdf"}
     contribute:
-      - {title: "Kernel BPF mailing list: the bug report", url: "https://lore.kernel.org/bpf/axPUDKyHAFXUXdp_@x1c/T/"}
-      - {title: "Kernel BPF mailing list: the patch", url: "https://lore.kernel.org/bpf/20261208070905.128385-1-r41k0u@ubuntu.com/T/"}
+      - {title: "ebpf_gen issues", url: "https://github.com/fplaunchpad/ebpf_gen/issues"}
 
   - id: verified-compilers
     name: Verified compilers, written with agents
