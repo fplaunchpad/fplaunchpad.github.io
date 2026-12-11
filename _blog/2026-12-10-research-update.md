@@ -15,17 +15,11 @@ blurb: >-
 
 Through recent events like the currently running [PL Winter School](/winter-school-2026/) and our [outreach activities](/blog/2026-11-fp-launchpad-in-the-community/) earlier this year, we've met many people enthusiastic about participating in our activities. In this blog post we do a whirlwind tour with many references and links to understand more about them. Find out what interests you and get in touch!
 
-FP Launchpad works on runtimes, compilers and security mechanisms whose behaviour can be proved, and teaches and builds a community around functional programming. This post describes each project, what the team is working on now, and where a newcomer can start.
-
-Volunteers who fill in the [contributor interest form](https://fplaunchpad.org/work-with-us/) are matched to one or two projects based on their background, and work with the team on our [Zulip](https://fplaunchpad.zulipchat.com/join/xc4hb7eprn2xidfgpkamor5q/) by forking the project's repository and opening pull requests. The [volunteers page](https://github.com/fplaunchpad/public_docs/blob/main/volunteers.md) lists the projects open to volunteers, and the [Active projects](/projects-preview/) page lets you filter every project by theme, output type, research group and status, or browse [everything by output type](/projects-preview/#by-output), such as all papers or all talks.
-
-<p style="font-size:0.9em;color:#666;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:0.5em 0;margin:1.2em 0;"><strong>In this post:</strong> <a href="#how-it-fits-together">Overview</a> · <a href="#runtimes-and-memory-management">Runtimes</a> · <a href="#concurrency-and-replicated-data">Concurrency</a> · <a href="#formal-methods">Formal methods</a> · <a href="#security">Security</a> · <a href="#social-good">Social good</a> · <a href="#education-and-training">Education and training</a> · <a href="#community-and-mentorship">Community and mentorship</a> · <a href="#getting-involved">Getting involved</a></p>
-
-## How it fits together
-
-Every project has one or more of five themes, and produces one or more of five types of output. The tags under each project below use this colour code, with a label if the project is planned or paused.
+Every project has one or more of five themes, and produces one or more of five types of output. The tags under each project below use this colour code, with a label if the project is paused.
 
 {% include projects-legend.html %}
+
+<p style="font-size:0.9em;color:#666;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:0.5em 0;margin:1.2em 0;"><strong>In this post:</strong> <a href="#runtimes-and-memory-management">Runtimes</a> · <a href="#concurrency-and-replicated-data">Concurrency</a> · <a href="#formal-methods">Formal methods</a> · <a href="#security">Security</a> · <a href="#social-good">Social good</a> · <a href="#education-and-training">Education and training</a> · <a href="#community-and-mentorship">Community and mentorship</a> · <a href="#getting-involved">Getting involved</a></p>
 
 ## Runtimes and memory management
 
