@@ -163,7 +163,7 @@ Verifying hardware designs written in Bluespec, in Lean, is planned but not yet 
 
 These projects apply the same techniques to software that planners and communities rely on, starting with climate and environmental data.
 
-*[Sanjay: one or two sentences on why we work on software for social good.]*
+As technologists, we want to help solve problems in the real world that are underserved by mainstream institutions, especially in the areas of climate and governance. We take our skills and toolset, collaborate with domain experts, understand their problems and provide technical solutions where feasible.
 
 <figure style="margin:1.5em 0;" markdown="0"><svg viewBox="0 0 680 240" width="100%" role="img" aria-labelledby="climfig-t" style="max-width:680px;font-family:inherit;"><title id="climfig-t">From satellite imagery through TESSERA embeddings and CoRE Stack pipelines to planners, with our checks on the pipelines</title><defs><marker id="clarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs><rect x="10" y="40" width="110" height="60" rx="6" fill="#f3f4f6" stroke="#999"/><text x="65" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="#333">Satellite</text><text x="65" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#333">imagery</text><line x1="120" y1="70" x2="150" y2="70" stroke="#555" marker-end="url(#clarr)"/><a href="#geospatial-embeddings"><rect x="152" y="40" width="120" height="60" rx="6" fill="#e6f7ef" stroke="#3a9a52"/><text x="212" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4d2a">TESSERA</text><text x="212" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4d2a">embeddings</text></a><line x1="272" y1="70" x2="302" y2="70" stroke="#555" stroke-dasharray="4 3" marker-end="url(#clarr)"/><text x="287" y="24" text-anchor="middle" font-size="10" fill="#666">evaluating</text><a href="#core-stack"><rect x="304" y="30" width="170" height="80" rx="6" fill="#e6f7ef" stroke="#3a9a52" stroke-width="2"/><text x="389" y="60" text-anchor="middle" font-size="14" font-weight="600" fill="#1d4d2a">CoRE Stack</text><text x="389" y="78" text-anchor="middle" font-size="12" fill="#1d4d2a">Python data pipelines:</text><text x="389" y="94" text-anchor="middle" font-size="12" fill="#1d4d2a">water, land, crops</text></a><line x1="474" y1="70" x2="504" y2="70" stroke="#555" marker-end="url(#clarr)"/><rect x="506" y="40" width="164" height="60" rx="6" fill="#f3f4f6" stroke="#999"/><text x="588" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="#333">Maps and reports for</text><text x="588" y="83" text-anchor="middle" font-size="13" font-weight="600" fill="#333">planners, communities</text><path d="M304 150 H474" stroke="#2a7ae2" stroke-width="2" fill="none"/><path d="M389 150 V112" stroke="#2a7ae2" stroke-width="2" fill="none" marker-end="url(#clarr)"/><rect x="200" y="150" width="380" height="76" rx="6" fill="#eef5fe" stroke="#2a7ae2"/><text x="390" y="172" text-anchor="middle" font-size="13" font-weight="600" fill="#1f3b63">Our guard rails, contributed upstream</text><text x="390" y="192" text-anchor="middle" font-size="12" fill="#1f3b63">types and runtime type checks · property-based tests</text><text x="390" y="210" text-anchor="middle" font-size="12" fill="#1f3b63">data sanity checks · restructured tests · Lean checks of formulas</text></svg><figcaption style="font-size:0.9em;color:#666;margin-top:0.4em;">The climate data pipeline, and where our work fits in.</figcaption></figure>
 
@@ -185,7 +185,7 @@ These projects apply the same techniques to software that planners and communiti
 
 ## Education and training
 
-*[Sanjay: the OCaml book and NPTEL course, the workshop material, and the PL Winter School (7 to 11 December), in your words.]*
+We are strongly involved in training people of all levels of maturity, from young students to experienced industry professionals, in our core areas of functional programming, systems, formal verification and programming language theory. We produce teaching material in the form of notebooks, lecture videos and expository articles, and also conduct workshops and schools, live and in person, all around the country.
 
 {% include project-meta.html id="ocaml-book" full=true %}
 
@@ -210,8 +210,6 @@ Two teaching projects are paused for now, with their material open for reuse: th
 Undergraduates at IIT Madras also do research projects with us: Madan's agent harness and Nandha's verified compilers above are two of them.
 
 ## Getting involved
-
-*[Sanjay: closing in your voice.]*
 
 When a project finds a bug or needs a feature in a tool it depends on, we contribute the fix to that tool's own repository.
 
