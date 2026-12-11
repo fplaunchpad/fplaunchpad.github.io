@@ -1,8 +1,8 @@
 ---
 layout: blog-post
-title: "What we work on: FP Launchpad's research projects"
+title: "What we're working on, and how you can participate"
 date: 2026-12-10
-author: Sanjay Karanth
+author: FP Launchpad
 permalink: /blog/2026-12-research-update/
 published: true
 unlisted: true
