@@ -3,9 +3,58 @@
 # Events whose end date (or start date) is today or later appear under "Upcoming".
 # `link` may be a site path or a full URL. `video` (optional) links to recordings.
 # `links` (optional) is a list of extra {label, url} links.
-# `news` (optional) lists news posts about the event. A news post is left off /updates/ when it
-# is an event's `link` or is listed in its `news`, so the event isn't shown twice.
+# `news` (optional) lists announcement posts about the event, for reference.
+# Events are timeless records: say what, when and where, and nothing that can go stale (open
+# calls, deadlines, "will open soon"). Time-bound news goes in a dated announcement (_posts/).
 events:
+  - title: "Talk by Aalok Thakkar and TVH Prathamesh: Rocq, Paper, Proof"
+    date: 2026-10-09
+    date_display: "9 October 2026"
+    location: "SSB 233, Dept of CSE, IIT Madras"
+    summary: >
+      Aalok Thakkar (Ashoka University) and TVH Prathamesh (Krea University) on proof assistants in
+      mathematics and formal methods, comparing Rocq, Lean and Isabelle, with DiagonaLean, their
+      project on formalising undecidability proofs in Lean with AI assistance, as a case study.
+
+  - title: "Talk by Aalok Thakkar: Clowns to the Left of Me, Jokers to the Right"
+    date: 2026-10-05
+    date_display: "5 October 2026"
+    location: "SSB 233, Dept of CSE, IIT Madras"
+    summary: >
+      Aalok Thakkar (Ashoka University) on differentiating algebraic datatypes to derive Huet's
+      zipper, and McBride's dissections, which give a tail-recursive fold for every polynomial datatype.
+    link: https://aalok-thakkar.github.io/
+
+  - title: "Syntax Error 2026 hackathon"
+    date: 2026-10-23
+    end: 2026-10-25
+    date_display: "23-25 October 2026"
+    location: "IIT Roorkee"
+    summary: >
+      The 13th edition of SDSLabs' annual student hackathon. FP Launchpad was Gold sponsor, and
+      SDSLabs added a Functional Programming track.
+    link: https://hackathon.sdslabs.co/
+
+  - title: "IICT 2026: Innovations in Compiler Technology"
+    date: 2026-10-02
+    end: 2026-10-03
+    date_display: "2-3 October 2026"
+    location: "IISc Bengaluru"
+    summary: >
+      Nine FP Launchpad members attended this ACM compilers conference and ran a booth, and
+      Pragyansh Chaturvedi presented the OCaml-MMTk work.
+    link: https://compilertech.org/
+
+  - title: "Healing Earth Workshop 2026"
+    date: 2026-09-11
+    end: 2026-09-12
+    date_display: "11-12 September 2026"
+    location: "Ashoka University, Sonipat"
+    summary: >
+      Smayan Agarwal, Kaustubh M and S Naveen attended this workshop on climate science and policy,
+      run by Ashoka's Centre for Climate Change and Sustainability.
+    link: https://3cs.ashoka.edu.in/healing-earth-workshop
+
   - title: "FP Launchpad PL Winter School 2026"
     date: 2026-12-07
     end: 2026-12-11
@@ -13,7 +62,7 @@ events:
     location: "CS15, Department of CSE, IIT Madras"
     summary: >
       Five days of programming languages, verification, and runtime systems, with six modules
-      and 20 lectures. The timetable is provisional; applications to attend will open soon.
+      and 20 lectures, organised by FP Launchpad.
     link: /winter-school-2026/
 
   - title: "FUN OCaml 2027"
@@ -23,11 +72,8 @@ events:
     location: "MLR Convention Centre, Bengaluru"
     summary: >
       FP Launchpad hosts the first FUN OCaml in India: a day of talks and a keynote, followed by a
-      day of workshops and collaborative hacking. The call for proposals is open through 30 September 2026.
+      day of workshops and collaborative hacking.
     link: https://fun-ocaml.com/
-    links:
-      - label: Call for proposals
-        url: https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp
     news:
       - /2026/09/07/fun-ocaml-2027-bangalore.html
 

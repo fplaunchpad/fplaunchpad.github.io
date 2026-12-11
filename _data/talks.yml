@@ -2,8 +2,47 @@
 # `venue_type`: external = an FPL member speaking elsewhere (shown as a Talk); internal = a team talk
 # at IIT Madras (shown as a Seminar). Talks by visiting speakers go in events.yml instead.
 # Optional: `date_display`, `abstract`, `slides` (+ `slides_label`), `video`, `repos`, `links` (list
-# of {label, url}), `news` (announcement posts this talk covers; they're then left off /updates/).
+# of {label, url}), `news` (announcement posts about this talk, for reference).
 talks:
+  - title: "Pipe spray attacks: how to own the address space from an OOB in kernelspace"
+    speaker: Pragyansh Chaturvedi
+    designation: Fellow
+    date: 2026-12-02
+    venue: SSB 233, CSE, IIT Madras
+    venue_type: internal
+    abstract: >
+      A hands-on walk through an attack built on a bug found in the Linux BPF subsystem, and how
+      such bugs can be turned into viable attack payloads.
+
+  - title: "Datatypes in, Zippers out!"
+    speaker: Smayan Agarwal
+    designation: Fellow
+    date: 2026-11-27
+    venue: SSB 233, CSE, IIT Madras
+    venue_type: internal
+
+  - title: "An Approach to Vibecoding a Verified Compiler"
+    speaker: Nandha Gopi Krishna N
+    designation: BTech student, IIT Madras
+    date: 2026-10-16
+    venue: CS15, CSE, IIT Madras
+    venue_type: internal
+    slides: /assets/talks/nandha-gopi-krishna-vibecoding-verified-compiler.pdf
+
+  - title: "ocaml-mmtk: Porting OCaml to the MMTk Garbage Collector"
+    speaker: Pragyansh Chaturvedi
+    designation: Fellow
+    date: 2026-10-01
+    venue: PACE Research Huddle, online
+    venue_type: internal
+    abstract: >
+      ocaml-mmtk is a fork of OCaml that replaces the stock garbage collector with MMTk bindings
+      hooked into the OCaml runtime, so OCaml can use the collectors that ship with MMTk, such as
+      NoGC, SemiSpace, MarkSweep and Immix.
+    repos:
+      - name: ocaml-mmtk
+        url: https://github.com/fplaunchpad/ocaml-mmtk
+
   - title: "Textbooks that run: interactive, zero-install CS education in the browser"
     speaker: KC Sivaramakrishnan
     designation: PI

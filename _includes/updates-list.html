@@ -15,13 +15,11 @@
 {%- assign all_talks = site.data.talks.talks -%}
 {%- assign all_events = site.data.events.events -%}
 {%- comment -%}
-  News is only for items that aren't an event, talk, or blog post. A news post is skipped when
-  its URL (or its `link`) is an event's link, a blog post's URL, or listed under an event's or
-  talk's `news`.
+  Announcements are dated logs and always appear, even when an event covers the same thing.
+  The only one skipped is an announcement that just points at a blog post (its URL or `link` is
+  a blog post's URL), since the blog post itself is listed.
 {%- endcomment -%}
 {%- capture covered -%}|
-{%- for e in all_events -%}{{ e.link }}|{%- for n in e.news -%}{{ n }}|{%- endfor -%}{%- endfor -%}
-{%- for t in all_talks -%}{%- for n in t.news -%}{{ n }}|{%- endfor -%}{%- endfor -%}
 {%- for b in site.blog -%}{{ b.url }}|{%- endfor -%}
 {%- endcapture -%}
 {%- capture keys -%}
