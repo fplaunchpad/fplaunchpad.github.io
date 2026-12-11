@@ -74,7 +74,7 @@ projects:
       - {name: fplaunchpad/verified_ocaml_gc, url: "https://github.com/fplaunchpad/verified_ocaml_gc"}
       - {name: fplaunchpad/pulse-verified-gc, url: "https://github.com/fplaunchpad/pulse-verified-gc"}
     materials:
-      - {type: paper, title: "A Mechanically Verified Garbage Collector for OCaml (JAR 2025)", url: "https://link.springer.com/article/10.1007/s10817-025-09721-0"}
+      - {type: paper, title: "A Mechanically Verified Garbage Collector for OCaml (JAR 2025)", url: "https://link.springer.com/article/10.1007/s10817-025-09721-0", ours: true}
       - {type: paper, title: "Proofs Promptly: Proof-Oriented Programming with AI Agents (ICFP 2026)", url: "https://doi.org/10.1145/3828709"}
       - {type: blog, title: "An agentic verified generational GC", url: "https://risemsr.github.io/blog/2026-08-21-gc/"}
       - {type: docs, title: "DESIGN_AND_IMPL.md", url: "https://github.com/FStarLang/pulse-verified-gc/blob/main/DESIGN_AND_IMPL.md"}
@@ -89,7 +89,7 @@ projects:
     short: "MMTk"
     group: Runtimes
     themes: [Research, Development (Open Source)]
-    outputs: [Code, Events]
+    outputs: [Code, Publications, Events]
     status: active
     volunteers: true
     people:
@@ -102,13 +102,13 @@ projects:
       - {name: fplaunchpad/mmtk-core, url: "https://github.com/fplaunchpad/mmtk-core"}
       - {name: fplaunchpad/mmtk-ocaml, url: "https://github.com/fplaunchpad/mmtk-ocaml"}
     materials:
-      - {type: video, title: "IICT 2026 talk: OCaml-MMTk: Porting OCaml to the MMTk Garbage Collection Framework", url: "https://www.youtube.com/watch?v=VdUT4RxRBPY"}
+      - {type: video, title: "IICT 2026 talk: OCaml-MMTk: Porting OCaml to the MMTk Garbage Collection Framework", url: "https://www.youtube.com/watch?v=VdUT4RxRBPY", ours: true}
       - {type: docs, title: "RESEARCH_QUESTIONS.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/RESEARCH_QUESTIONS.md"}
       - {type: docs, title: "RESULTS.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/RESULTS.md"}
       - {type: docs, title: "ROADMAP.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/ROADMAP.md"}
       - {type: docs, title: "BACTRIAN.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/gc/mmtk/BACTRIAN.md"}
       - {type: docs, title: "MMTk porting guide", url: "https://docs.mmtk.io/portingguide/prefix.html"}
-      - {type: paper, title: "Retrofitting Parallelism onto OCaml (ICFP 2020)", url: "https://arxiv.org/pdf/2004.11663"}
+      - {type: paper, title: "Retrofitting Parallelism onto OCaml (ICFP 2020)", url: "https://arxiv.org/pdf/2004.11663", ours: true}
       - {type: docs, title: "PERFORMANCE.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/PERFORMANCE.md"}
       - {type: docs, title: "SCALABILITY.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/SCALABILITY.md"}
       - {type: docs, title: "fork-handoff.md", url: "https://github.com/fplaunchpad/ocaml-mmtk/blob/HEAD/fork-handoff.md"}
@@ -136,9 +136,9 @@ projects:
       - {name: fplaunchpad/retro-httpaf-bench, url: "https://github.com/fplaunchpad/retro-httpaf-bench"}
       - {name: Mr-Daker/Ocaml-Bench-Research, url: "https://github.com/Mr-Daker/Ocaml-Bench-Research"}
     materials:
-      - {type: report, title: "Macro benchmarks in upstreaming automatic compaction (write-up)", url: "https://gist.github.com/curche/dbb7a0a7aab1acd63ab4300a935ae764"}
-      - {type: talk, title: "IndiaFOSS 2026: Benchmarking can be hard, here's why we're still creating a new one for OCaml", url: "https://fossunited.org/c/indiafoss/2026/cfp/6aasju7noq"}
-      - {type: video, title: "IndiaFOSS 2026 devroom recording", url: "https://www.youtube.com/watch?v=rb1ZALRGFjw"}
+      - {type: report, title: "Macro benchmarks in upstreaming automatic compaction (write-up)", url: "https://gist.github.com/curche/dbb7a0a7aab1acd63ab4300a935ae764", ours: true}
+      - {type: talk, title: "IndiaFOSS 2026: Benchmarking can be hard, here's why we're still creating a new one for OCaml", url: "https://fossunited.org/c/indiafoss/2026/cfp/6aasju7noq", ours: true}
+      - {type: video, title: "IndiaFOSS 2026 devroom recording", url: "https://www.youtube.com/watch?v=rb1ZALRGFjw", ours: true}
       - {type: slides, title: "Stefan Marr, Benchmarking on Modern Hardware (PLISS 2026)", url: "https://pliss.org/2026/slides/marr2.pdf"}
       - {type: docs, title: "running-ng documentation", url: "https://anupli.github.io/running-ng/"}
       - {type: docs, title: "macro-benches README", url: "https://github.com/ocaml-bench/macro-benches#readme"}
@@ -184,7 +184,7 @@ projects:
       - {name: ocaml/ocaml, url: "https://github.com/ocaml/ocaml"}
       - {name: fplaunchpad/ocaml-audit, url: "https://github.com/fplaunchpad/ocaml-audit"}
     materials:
-      - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding (IndiCS 2026 talk, written up)", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/"}
+      - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding (IndiCS 2026 talk, written up)", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/", ours: true}
     contribute:
       - {title: "OCaml pull requests from this work", url: "https://github.com/ocaml/ocaml/pulls?q=is%3Apr+author%3Akayceesrk"}
       - {title: "Free the stacks of unreachable continuations (#15419)", url: "https://github.com/ocaml/ocaml/pull/15419"}
@@ -204,10 +204,10 @@ projects:
       A review of the literature on effect handlers and effect systems, towards proposals for how OCaml could type its effects.
     repos: []
     materials:
-      - {type: paper, title: "Retrofitting Effect Handlers onto OCaml (PLDI 2021)", url: "https://arxiv.org/abs/2104.00250"}
+      - {type: paper, title: "Retrofitting Effect Handlers onto OCaml (PLDI 2021)", url: "https://arxiv.org/abs/2104.00250", ours: true}
       - {type: docs, title: "OCaml manual: effect handlers", url: "https://ocaml.org/manual/5.4/effects.html"}
       - {type: docs, title: "OCaml Discuss: what's the status of typed effects?", url: "https://discuss.ocaml.org/t/whats-the-status-of-typed-effects/18439"}
-      - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/"}
+      - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/", ours: true}
     contribute:
       - {title: "Open upstream PR: free the stacks of unreachable continuations (#15419)", url: "https://github.com/ocaml/ocaml/pull/15419"}
       - {title: "Open upstream PR: fix space leak in shallow handlers (#15399)", url: "https://github.com/ocaml/ocaml/pull/15399"}
@@ -217,7 +217,7 @@ projects:
     short: "Reagents"
     group: Concurrency
     themes: [Research]
-    outputs: [Code, Publications]
+    outputs: [Code]
     status: active
     volunteers: true
     people:
@@ -260,9 +260,9 @@ projects:
       Model checkers that explore every way the replicas of a CRDT can interleave, to check that they converge to the intended result; the work has moved from operation-based to state-based CRDTs.
     repos: []
     materials:
-      - {type: paper, title: "Automatically Verifying Replication-aware Linearizability (OOPSLA 2025)", url: "https://arxiv.org/abs/2502.19967"}
-      - {type: talk, title: "Seminar: Sound and Optimal Stateless Model Checking for Operation Based CRDTs", url: "/updates/#talk-sound-and-optimal-stateless-model-checking-for-operation-based-crdts"}
-      - {type: slides, title: "PaPoC 2026 keynote slides (RDT verification)", url: "https://kcsrk.info/slides/RDT_verification_papoc_2026.pdf"}
+      - {type: paper, title: "Automatically Verifying Replication-aware Linearizability (OOPSLA 2025)", url: "https://arxiv.org/abs/2502.19967", ours: true}
+      - {type: talk, title: "Seminar: Sound and Optimal Stateless Model Checking for Operation Based CRDTs", url: "/updates/#talk-sound-and-optimal-stateless-model-checking-for-operation-based-crdts", ours: true}
+      - {type: slides, title: "PaPoC 2026 keynote slides (RDT verification)", url: "https://kcsrk.info/slides/RDT_verification_papoc_2026.pdf", ours: true}
       - {type: paper, title: "Shapiro et al., A comprehensive study of CRDTs", url: "https://inria.hal.science/inria-00555588/document"}
     contribute: []
 
@@ -285,14 +285,14 @@ projects:
       - {name: fplaunchpad/peepul, url: "https://github.com/fplaunchpad/peepul"}
       - {name: fplaunchpad/Sal_paper, url: "https://github.com/fplaunchpad/Sal_paper"}
     materials:
-      - {type: paper, title: "Sal: Multi-modal Verification of Replicated Data Types (PaPoC 2026)", url: "https://kcsrk.info/papers/sal_jan26.pdf"}
-      - {type: explainer, title: "Sal explainer and playgrounds", url: "/sal/"}
-      - {type: blog, title: "From Convergence to Confidence", url: "https://kcsrk.info/verification/rdts/lean/2026/04/28/from-convergence-to-confidence/"}
-      - {type: blog, title: "Tombstone-free RGA", url: "https://methaphur.github.io/blogs/replicated-growable-array/"}
-      - {type: slides, title: "PaPoC 2026 keynote slides", url: "https://kcsrk.info/slides/RDT_verification_papoc_2026.pdf"}
-      - {type: slides, title: "Convergence is Not Enough (SERI, IIIT Hyderabad)", url: "https://kcsrk.info/slides/RDT_verification_SERI_IIITH.pdf"}
-      - {type: slides, title: "Convergence is Not Enough: Verifying RDTs in Lean (LeanLang, IISc)", url: "https://kcsrk.info/slides/RDT_verification_Lean_IISc.pdf"}
-      - {type: slides, title: "Tombstone-free RGA talk slides", url: "/assets/talks/harisankar-b-tombstone-free-rga.pdf"}
+      - {type: paper, title: "Sal: Multi-modal Verification of Replicated Data Types (PaPoC 2026)", url: "https://kcsrk.info/papers/sal_jan26.pdf", ours: true}
+      - {type: explainer, title: "Sal explainer and playgrounds", url: "/sal/", ours: true}
+      - {type: blog, title: "From Convergence to Confidence", url: "https://kcsrk.info/verification/rdts/lean/2026/04/28/from-convergence-to-confidence/", ours: true}
+      - {type: blog, title: "Tombstone-free RGA", url: "https://methaphur.github.io/blogs/replicated-growable-array/", ours: true}
+      - {type: slides, title: "PaPoC 2026 keynote slides", url: "https://kcsrk.info/slides/RDT_verification_papoc_2026.pdf", ours: true}
+      - {type: slides, title: "Convergence is Not Enough (SERI, IIIT Hyderabad)", url: "https://kcsrk.info/slides/RDT_verification_SERI_IIITH.pdf", ours: true}
+      - {type: slides, title: "Convergence is Not Enough: Verifying RDTs in Lean (LeanLang, IISc)", url: "https://kcsrk.info/slides/RDT_verification_Lean_IISc.pdf", ours: true}
+      - {type: slides, title: "Tombstone-free RGA talk slides", url: "/assets/talks/harisankar-b-tombstone-free-rga.pdf", ours: true}
       - {type: docs, title: "sal README", url: "https://github.com/fplaunchpad/sal#readme"}
     contribute:
       - {title: "PRIORITIZED_REMAINING_WORK.md (task list)", url: "https://github.com/fplaunchpad/sal/blob/main/PRIORITIZED_REMAINING_WORK.md"}
@@ -338,8 +338,8 @@ projects:
       - {name: fplaunchpad/prevail-signed, url: "https://github.com/fplaunchpad/prevail-signed"}
       - {name: fplaunchpad/verifier-study, url: "https://github.com/fplaunchpad/verifier-study"}
     materials:
-      - {type: talk, title: "Seminar: Making Sense of eBPF", url: "/updates/#talk-making-sense-of-ebpf"}
-      - {type: talk, title: "IndiaFOSS 2026: PythonBPF, now with loops, custom funcs, and more maps", url: "https://fossunited.org/c/indiafoss/2026/cfp/299lpkmuqh"}
+      - {type: talk, title: "Seminar: Making Sense of eBPF", url: "/updates/#talk-making-sense-of-ebpf", ours: true}
+      - {type: talk, title: "IndiaFOSS 2026: PythonBPF, now with loops, custom funcs, and more maps", url: "https://fossunited.org/c/indiafoss/2026/cfp/299lpkmuqh", ours: true}
       - {type: docs, title: "Keel IR specification", url: "https://github.com/fplaunchpad/ebpf_gen/blob/main/ir/SPEC.md"}
       - {type: docs, title: "F* walkthrough and constraints", url: "https://github.com/fplaunchpad/ebpf_gen/tree/main/fstar"}
       - {type: docs, title: "Linux kernel BPF verifier documentation", url: "https://docs.kernel.org/bpf/verifier.html"}
@@ -353,7 +353,7 @@ projects:
     short: "Verified compilers"
     group: Formal Methods
     themes: [Research, Community and Mentorship]
-    outputs: [Code, Fellowships and Mentorship]
+    outputs: [Code, Publications, Fellowships and Mentorship]
     status: active
     volunteers: true
     people:
@@ -371,7 +371,7 @@ projects:
       - {type: docs, title: "Hax documentation", url: "https://hax.cryspen.com/"}
       - {type: docs, title: "Aeneas", url: "https://aeneasverif.github.io/"}
       - {type: docs, title: "Melocoton: formal OCaml/C FFI semantics", url: "https://melocoton-project.github.io/"}
-      - {type: blog, title: "FP Launchpad update, Specifications and proofs", url: "/blog/2026-09-fp-launchpad-update/"}
+      - {type: blog, title: "FP Launchpad update, Specifications and proofs", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
     contribute: []
 
   - id: explainable-crypto
@@ -393,7 +393,7 @@ projects:
     repos:
       - {name: fplaunchpad/explainable-cryptography, url: "https://github.com/fplaunchpad/explainable-cryptography"}
     materials:
-      - {type: explainer, title: "Helios ballot secrecy explainer (what Lean found)", url: "https://claude.ai/artifact/95NEa5hA5E9gnq5QUAzMSB?sk=p_nAKownBbE6sXZcpbmAeQ"}
+      - {type: explainer, title: "Helios ballot secrecy explainer (what Lean found)", url: "https://claude.ai/artifact/95NEa5hA5E9gnq5QUAzMSB?sk=p_nAKownBbE6sXZcpbmAeQ", ours: true}
       - {type: docs, title: "Project proposal: Explainable Verified Cryptography", url: "https://hackmd.io/@kayceesrk/rkXa4Wqrfx"}
       - {type: docs, title: "Katz-Lindell formalisation in Lean", url: "https://github.com/fplaunchpad/explainable-cryptography/tree/main/ExplainableCrypto/KatzLindell"}
       - {type: docs, title: "Demo guide", url: "https://github.com/fplaunchpad/explainable-cryptography/blob/main/docs/demos.md"}
@@ -410,7 +410,7 @@ projects:
     short: "Verified internet"
     group: Formal Methods
     themes: [Research]
-    outputs: [Publications]
+    outputs: []
     status: active
     volunteers: false
     people:
@@ -485,8 +485,8 @@ projects:
       - {name: fplaunchpad/fides-sanitizer, url: "https://github.com/fplaunchpad/fides-sanitizer"}
       - {name: fplaunchpad/fides_formalisation, url: "https://github.com/fplaunchpad/fides_formalisation"}
     materials:
-      - {type: paper, title: "FIDES: End-to-end Compartments for Mixed-language Systems (AsiaCCS 2026)", url: "https://kcsrk.info/papers/fides_asiaccs_2026.pdf"}
-      - {type: blog, title: "FP Launchpad update, Mixed-language security", url: "/blog/2026-09-fp-launchpad-update/"}
+      - {type: paper, title: "FIDES: End-to-end Compartments for Mixed-language Systems (AsiaCCS 2026)", url: "https://kcsrk.info/papers/fides_asiaccs_2026.pdf", ours: true}
+      - {type: blog, title: "FP Launchpad update, Mixed-language security", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
       - {type: docs, title: "FIDES-Docker README (hands-on demo)", url: "https://github.com/fplaunchpad/FIDES-Docker"}
     contribute: []
 
@@ -495,7 +495,7 @@ projects:
     short: "OxCaml crypto"
     group: Security
     themes: [Research, Development (Open Source)]
-    outputs: [Code, Publications]
+    outputs: [Code, Publications, Events]
     status: active
     volunteers: true
     people:
@@ -506,11 +506,11 @@ projects:
       - {name: fplaunchpad/oxcaml-crypto-study, url: "https://github.com/fplaunchpad/oxcaml-crypto-study"}
       - {name: fplaunchpad/OxCaml-Crypto, url: "https://github.com/fplaunchpad/OxCaml-Crypto"}
     materials:
-      - {type: report, title: "Performance Engineering of Cryptographic Primitives in OCaml and OxCaml", url: "https://github.com/fplaunchpad/OxCaml-Crypto/blob/main/report/Performance_Engineering_of_Cryptographic_Primitives_in_OCaml_and_OxCaml.pdf"}
+      - {type: report, title: "Performance Engineering of Cryptographic Primitives in OCaml and OxCaml", url: "https://github.com/fplaunchpad/OxCaml-Crypto/blob/main/report/Performance_Engineering_of_Cryptographic_Primitives_in_OCaml_and_OxCaml.pdf", ours: true}
       - {type: docs, title: "manifesto.md (research question and method)", url: "https://github.com/fplaunchpad/oxcaml-crypto-study/blob/main/manifesto.md"}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part I", url: "https://www.youtube.com/watch?v=4bGWg3liqZU"}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part II", url: "https://www.youtube.com/watch?v=Fyoz4QYAd9A"}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part III", url: "https://www.youtube.com/watch?v=IoD15o7QpcI"}
+      - {type: video, title: "Introduction to Modes in OxCaml, Part I", url: "https://www.youtube.com/watch?v=4bGWg3liqZU", ours: true}
+      - {type: video, title: "Introduction to Modes in OxCaml, Part II", url: "https://www.youtube.com/watch?v=Fyoz4QYAd9A", ours: true}
+      - {type: video, title: "Introduction to Modes in OxCaml, Part III", url: "https://www.youtube.com/watch?v=IoD15o7QpcI", ours: true}
       - {type: docs, title: "OxCaml documentation", url: "https://oxcaml.org/"}
       - {type: docs, title: "oxcaml-crypto-study README (setup and tests)", url: "https://github.com/fplaunchpad/oxcaml-crypto-study#readme"}
       - {type: docs, title: "cryptokit (C-backed reference library)", url: "https://github.com/xavierleroy/cryptokit"}
@@ -521,7 +521,7 @@ projects:
     short: "OxCaml IFC"
     group: Security
     themes: [Research]
-    outputs: [Code]
+    outputs: [Code, Events]
     status: paused
     volunteers: true
     people: []
@@ -529,7 +529,7 @@ projects:
       Tracking sensitive information through OxCaml programs with types. Paused for now.
     repos: []
     materials:
-      - {type: slides, title: "Modes in OxCaml talk slides", url: "https://github.com/fplaunchpad/oxcaml-talk"}
+      - {type: slides, title: "Modes in OxCaml talk slides", url: "https://github.com/fplaunchpad/oxcaml-talk", ours: true}
       - {type: docs, title: "Cocoon: static IFC in Rust", url: "https://github.com/PLaSSticity/Cocoon-implementation"}
     contribute: []
 
@@ -615,7 +615,7 @@ projects:
     short: "OCaml book"
     group: Pedagogy
     themes: [Education and Training, Development (Open Source)]
-    outputs: [Courses, Code, Events]
+    outputs: [Code, Publications, Events, Courses]
     status: active
     volunteers: true
     people:
@@ -628,11 +628,11 @@ projects:
       - {name: fplaunchpad/ocaml_nptel, url: "https://github.com/fplaunchpad/ocaml_nptel"}
       - {name: fplaunchpad/ocaml-browser-vm, url: "https://github.com/fplaunchpad/ocaml-browser-vm"}
     materials:
-      - {type: book, title: "Functional Programming with OCaml (live book)", url: "/ocaml_nptel/"}
-      - {type: course, title: "NPTEL course page", url: "https://nptel.ac.in/courses/106106002"}
-      - {type: blog, title: "An O(x)Caml book that runs", url: "https://kcsrk.info/ocaml/oxcaml/teaching/nptel/llm/2026/06/13/an-oxcaml-book-that-runs/"}
-      - {type: video, title: "IndiaFOSS 2026 talk: Textbooks that run", url: "https://www.youtube.com/watch?v=2KjUZ5HFSeI&t=4564s"}
-      - {type: talk, title: "IndiaFOSS 2026: Textbooks that run (abstract)", url: "https://fossunited.org/c/indiafoss/2026/cfp/8s4g5qj3oq"}
+      - {type: book, title: "Functional Programming with OCaml (live book)", url: "/ocaml_nptel/", ours: true}
+      - {type: course, title: "NPTEL course page", url: "https://nptel.ac.in/courses/106106002", ours: true}
+      - {type: blog, title: "An O(x)Caml book that runs", url: "https://kcsrk.info/ocaml/oxcaml/teaching/nptel/llm/2026/06/13/an-oxcaml-book-that-runs/", ours: true}
+      - {type: video, title: "IndiaFOSS 2026 talk: Textbooks that run", url: "https://www.youtube.com/watch?v=2KjUZ5HFSeI&t=4564s", ours: true}
+      - {type: talk, title: "IndiaFOSS 2026: Textbooks that run (abstract)", url: "https://fossunited.org/c/indiafoss/2026/cfp/8s4g5qj3oq", ours: true}
       - {type: docs, title: "ocaml_nptel README (build, preview, test)", url: "https://github.com/fplaunchpad/ocaml_nptel#readme"}
     contribute:
       - {title: "Open issues", url: "https://github.com/fplaunchpad/ocaml_nptel/issues"}
@@ -655,11 +655,11 @@ projects:
       - {name: fplaunchpad/cs3300_m26, url: "https://github.com/fplaunchpad/cs3300_m26"}
       - {name: fplaunchpad/training, url: "https://github.com/fplaunchpad/training"}
     materials:
-      - {type: course, title: "CS6225 Programs and Proofs lectures", url: "https://youtube.com/playlist?list=PLt0HgEXFOHdkfd7phdKKmTIuwHEvPX0qb"}
-      - {type: course, title: "CS6868 Concurrent Programming course site", url: "/cs6868_s26/"}
-      - {type: course, title: "PL Winter School 2026", url: "/winter-school-2026/"}
-      - {type: video, title: "PL Winter School 2026 livestream", url: "https://www.youtube.com/watch?v=zwv9Mpkr2gI"}
-      - {type: talk, title: "Talks and seminars", url: "/updates/"}
+      - {type: course, title: "CS6225 Programs and Proofs lectures", url: "https://youtube.com/playlist?list=PLt0HgEXFOHdkfd7phdKKmTIuwHEvPX0qb", ours: true}
+      - {type: course, title: "CS6868 Concurrent Programming course site", url: "/cs6868_s26/", ours: true}
+      - {type: course, title: "PL Winter School 2026", url: "/winter-school-2026/", ours: true}
+      - {type: video, title: "PL Winter School 2026 livestream", url: "https://www.youtube.com/watch?v=zwv9Mpkr2gI", ours: true}
+      - {type: talk, title: "Talks and seminars", url: "/updates/", ours: true}
     contribute: []
 
   - id: workshops
@@ -667,7 +667,7 @@ projects:
     short: "Workshops"
     group: Pedagogy
     themes: [Education and Training]
-    outputs: [Events, Courses]
+    outputs: [Publications, Events, Courses]
     status: paused
     volunteers: true
     people:
@@ -679,8 +679,8 @@ projects:
       - {name: fplaunchpad/learn-ocaml-workshop-2026, url: "https://github.com/fplaunchpad/learn-ocaml-workshop-2026"}
       - {name: fplaunchpad/IndiaFOSS_OCaml_workshop_2026, url: "https://github.com/fplaunchpad/IndiaFOSS_OCaml_workshop_2026"}
     materials:
-      - {type: course, title: "Fun and Profit with OCaml (live workshop)", url: "/indiafoss-2026-ocaml-workshop/"}
-      - {type: blog, title: "Community post, workshop section", url: "/blog/2026-11-fp-launchpad-in-the-community/#the-workshop"}
+      - {type: course, title: "Fun and Profit with OCaml (live workshop)", url: "/indiafoss-2026-ocaml-workshop/", ours: true}
+      - {type: blog, title: "Community post, workshop section", url: "/blog/2026-11-fp-launchpad-in-the-community/#the-workshop", ours: true}
       - {type: docs, title: "IndiaFOSS 2026 page", url: "/indiafoss-2026/"}
       - {type: book, title: "Real World OCaml", url: "https://dev.realworldocaml.org/guided-tour.html"}
       - {type: book, title: "CS3110 textbook", url: "https://cs3110.github.io/textbook/chapters/basics/intro.html"}
@@ -691,7 +691,7 @@ projects:
     short: "DSCheck"
     group: Concurrency
     themes: [Development (Open Source), Education and Training]
-    outputs: [Code]
+    outputs: [Code, Publications, Courses]
     status: paused
     volunteers: true
     people:
@@ -702,11 +702,11 @@ projects:
       - {name: ocaml-multicore/dscheck, url: "https://github.com/ocaml-multicore/dscheck"}
       - {name: fplaunchpad/cs6868_s26, url: "https://github.com/fplaunchpad/cs6868_s26"}
     materials:
-      - {type: blog, title: "What the interns built, DSCheck section", url: "/blog/what-the-interns-built/"}
+      - {type: blog, title: "What the interns built, DSCheck section", url: "/blog/what-the-interns-built/", ours: true}
       - {type: paper, title: "Flanagan and Godefroid, Dynamic Partial-Order Reduction (POPL 2005)", url: "https://users.soe.ucsc.edu/~cormac/papers/popl05.pdf"}
       - {type: docs, title: "DSCheck README", url: "https://github.com/ocaml-multicore/dscheck#readme"}
       - {type: docs, title: "DSCheck tests", url: "https://github.com/ocaml-multicore/dscheck/tree/main/tests"}
-      - {type: course, title: "CS6868 course site (concurrency background)", url: "/cs6868_s26/"}
+      - {type: course, title: "CS6868 course site (concurrency background)", url: "/cs6868_s26/", ours: true}
     contribute:
       - {title: "Starter issue: add Domain.join", url: "https://github.com/ocaml-multicore/dscheck/issues/10"}
       - {title: "Starter issue: record Atomic call locations", url: "https://github.com/ocaml-multicore/dscheck/issues/11"}
@@ -719,7 +719,7 @@ projects:
     short: "Learn2Lean"
     group: Pedagogy
     themes: [Education and Training]
-    outputs: [Courses, Code]
+    outputs: [Code, Publications, Events, Courses]
     status: paused
     volunteers: true
     people: []
@@ -728,9 +728,9 @@ projects:
     repos:
       - {name: fplaunchpad/Learn2Lean, url: "https://github.com/fplaunchpad/Learn2Lean"}
     materials:
-      - {type: book, title: "Learn2Lean web book", url: "https://unordinary19.github.io/Lean_formalization/"}
-      - {type: blog, title: "What the interns built, Learn2Lean section", url: "/blog/what-the-interns-built/"}
-      - {type: talk, title: "IndiaFOSS 2026 talk: Long Division Has a Proof", url: "https://fossunited.org/c/indiafoss/2026/cfp/9qjtkvb2gi"}
+      - {type: book, title: "Learn2Lean web book", url: "https://unordinary19.github.io/Lean_formalization/", ours: true}
+      - {type: blog, title: "What the interns built, Learn2Lean section", url: "/blog/what-the-interns-built/", ours: true}
+      - {type: talk, title: "IndiaFOSS 2026 talk: Long Division Has a Proof", url: "https://fossunited.org/c/indiafoss/2026/cfp/9qjtkvb2gi", ours: true}
       - {type: book, title: "Natural Number Game", url: "https://adam.math.hhu.de/#/g/hhu-adam/NNG4"}
       - {type: book, title: "Mechanics of Proof", url: "https://hrmacbeth.github.io/math2001/"}
     contribute: []
@@ -740,7 +740,7 @@ projects:
     short: "Fellowship"
     group: Community
     themes: [Community and Mentorship]
-    outputs: [Fellowships and Mentorship]
+    outputs: [Publications, Fellowships and Mentorship]
     status: active
     volunteers: false
     people: []
@@ -748,7 +748,7 @@ projects:
       Two fully funded years of systems and functional programming research at IIT Madras for recent graduates; the fellows work on the projects above.
     repos: []
     materials:
-      - {type: blog, title: "Applications open: Cohort 2", url: "/2026/09/24/applications-open-post-bacc-fellowship-cohort-2.html"}
+      - {type: blog, title: "Applications open: Cohort 2", url: "/2026/09/24/applications-open-post-bacc-fellowship-cohort-2.html", ours: true}
     contribute: []
 
   - id: volunteer-programme
@@ -773,7 +773,7 @@ projects:
     short: "Events"
     group: Community
     themes: [Community and Mentorship]
-    outputs: [Events]
+    outputs: [Publications, Events]
     status: active
     volunteers: false
     people: []
@@ -781,6 +781,6 @@ projects:
       Talks, workshops and booths at community conferences such as IndiaFOSS and IICT, hackathon sponsorships, and FUN OCaml, which we host in Bengaluru on 25 and 26 January 2027.
     repos: []
     materials:
-      - {type: blog, title: "FP Launchpad in the community, September to November 2026", url: "/blog/2026-11-fp-launchpad-in-the-community/"}
-      - {type: talk, title: "FUN OCaml 2027, Bengaluru", url: "https://fun-ocaml.com/"}
+      - {type: blog, title: "FP Launchpad in the community, September to November 2026", url: "/blog/2026-11-fp-launchpad-in-the-community/", ours: true}
+      - {type: talk, title: "FUN OCaml 2027, Bengaluru", url: "https://fun-ocaml.com/", ours: true}
     contribute: []
