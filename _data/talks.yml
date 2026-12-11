@@ -2,7 +2,7 @@
 # `venue_type`: external = an FPL member speaking elsewhere (shown as a Talk); internal = a team talk
 # at IIT Madras (shown as a Seminar). Talks by visiting speakers go in events.yml instead.
 # Optional: `date_display`, `abstract`, `slides` (+ `slides_label`), `video`, `repos`, `links` (list
-# of {label, url}), `news` (announcement posts this talk covers; they're then left off /updates/).
+# of {label, url}), `news` (announcement posts about this talk, for reference).
 talks:
   - title: "Pipe spray attacks: how to own the address space from an OOB in kernelspace"
     speaker: Pragyansh Chaturvedi
