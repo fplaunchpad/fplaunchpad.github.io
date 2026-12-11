@@ -97,6 +97,10 @@
         {
           "label": "Lecture 1 slides (PDF)",
           "url": "/assets/slides/security-protocols-lecture-1.pdf"
+        },
+        {
+          "label": "Lecture 2 slides (PDF)",
+          "url": "/assets/slides/security-protocols-lecture-2.pdf"
         }
       ]
     },
@@ -122,8 +126,16 @@
           "url": "/assets/slides/02-separation-logic.pdf"
         },
         {
+          "label": "Lecture 3 slides – Concurrent Separation Logic, in VeriFast and Iris (PDF)",
+          "url": "/assets/slides/03-concurrent-separation-logic.pdf"
+        },
+        {
           "label": "VeriFast code examples for lectures 1 and 2 (ZIP)",
           "url": "/assets/slides/verifast-code.zip"
+        },
+        {
+          "label": "VeriFast and Iris code examples for lecture 3 (ZIP)",
+          "url": "/assets/slides/separation-logic-lecture-3-code.zip"
         },
         {
           "label": "VeriFast repository and installation instructions",
