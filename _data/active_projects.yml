@@ -43,6 +43,7 @@ output_colors:
 
 # Which output type each material type counts towards (used for "browse by output type").
 material_types:
+  news: {label: News, output: none, icon: "📰"}
   paper: {label: Paper, output: Publications, icon: "📄"}
   report: {label: Report, output: Publications, icon: "📄"}
   blog: {label: Blog post, output: Publications, icon: "📰"}
@@ -72,7 +73,6 @@ projects:
     repos:
       - {name: FStarLang/pulse-verified-gc, url: "https://github.com/FStarLang/pulse-verified-gc"}
       - {name: fplaunchpad/verified_ocaml_gc, url: "https://github.com/fplaunchpad/verified_ocaml_gc"}
-      - {name: fplaunchpad/pulse-verified-gc, url: "https://github.com/fplaunchpad/pulse-verified-gc"}
     materials:
       - {type: paper, title: "A Mechanically Verified Garbage Collector for OCaml (JAR 2025)", url: "https://link.springer.com/article/10.1007/s10817-025-09721-0", ours: true}
       - {type: paper, title: "Proofs Promptly: Proof-Oriented Programming with AI Agents (ICFP 2026)", url: "https://doi.org/10.1145/3828709"}
@@ -142,14 +142,13 @@ projects:
       - {title: "Starter issue: an odoc benchmark", url: "https://github.com/ocaml-bench/macro-benches/issues/45"}
       - {title: "Starter issue: a merlin benchmark", url: "https://github.com/ocaml-bench/macro-benches/issues/16"}
       - {title: "Starter issue: the ocaml.org web server as a benchmark", url: "https://github.com/ocaml-bench/macro-benches/issues/62"}
-      - {title: "Upstream PR: automatic compaction from OxCaml", url: "https://github.com/ocaml/ocaml/pull/15228"}
 
   - id: agentic-harness
     name: Agents for runtime performance
     short: "Agent harness"
     group: Runtimes
     themes: [Research, Community and Mentorship]
-    outputs: [Code, Fellowships and Mentorship]
+    outputs: [Fellowships and Mentorship]
     status: active
     volunteers: false
     people:
@@ -190,7 +189,7 @@ projects:
     short: "Typed effects"
     group: Runtimes
     themes: [Research]
-    outputs: [Publications]
+    outputs: []
     status: active
     volunteers: true
     people:
@@ -199,13 +198,9 @@ projects:
       A review of the literature on effect handlers and effect systems, towards proposals for how OCaml could type its effects.
     repos: []
     materials:
-      - {type: paper, title: "Retrofitting Effect Handlers onto OCaml (PLDI 2021)", url: "https://arxiv.org/abs/2104.00250", ours: true}
+      - {type: paper, title: "Retrofitting Effect Handlers onto OCaml (PLDI 2021)", url: "https://arxiv.org/abs/2104.00250"}
       - {type: docs, title: "OCaml manual: effect handlers", url: "https://ocaml.org/manual/5.4/effects.html"}
       - {type: docs, title: "OCaml Discuss: what's the status of typed effects?", url: "https://discuss.ocaml.org/t/whats-the-status-of-typed-effects/18439"}
-      - {type: blog, title: "The Unreasonable Effectiveness of Vibeproving for Bug Finding", url: "https://kcsrk.info/ocaml/verification/llm/2026/12/02/vibeproving-for-bug-finding/", ours: true}
-    contribute:
-      - {title: "Open upstream PR: free the stacks of unreachable continuations (#15419)", url: "https://github.com/ocaml/ocaml/pull/15419"}
-      - {title: "Open upstream PR: fix space leak in shallow handlers (#15399)", url: "https://github.com/ocaml/ocaml/pull/15399"}
 
   - id: lock-free-stm
     name: Lock-free transactional memory (Reagents)
@@ -218,8 +213,8 @@ projects:
     people:
       - {name: Durwasa Chakraborty, role: PhD student, url: "https://durwasa-chakraborty.github.io"}
       - {name: Vimala Soundarapandian, role: Research Scientist, url: "https://sites.google.com/view/vimala90/"}
-      - {name: Emmadisetty Sai Shervan, role: Intern, url: "https://github.com/shervan0714"}
-      - {name: Krutarth Patel, role: Intern, url: "https://github.com/kuku929"}
+      - {name: Emmadisetty Sai Shervan, role: BTech student, url: "https://github.com/shervan0714"}
+      - {name: Krutarth Patel, role: BTech student, url: "https://github.com/kuku929"}
     summary: >-
       Composable lock-free operations for OCaml, built up in layers and proved correct against an operational semantics in Lean.
       The proof for pessimistic locking is complete; the proof for optimistic locking is in progress.
@@ -348,7 +343,7 @@ projects:
     short: "Verified compilers"
     group: Formal Methods
     themes: [Research, Community and Mentorship]
-    outputs: [Code, Publications, Fellowships and Mentorship]
+    outputs: [Code, Fellowships and Mentorship]
     status: active
     volunteers: true
     people:
@@ -366,7 +361,7 @@ projects:
       - {type: docs, title: "Hax documentation", url: "https://hax.cryspen.com/"}
       - {type: docs, title: "Aeneas", url: "https://aeneasverif.github.io/"}
       - {type: docs, title: "Melocoton: formal OCaml/C FFI semantics", url: "https://melocoton-project.github.io/"}
-      - {type: blog, title: "FP Launchpad update, Specifications and proofs", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
+      - {type: news, title: "FP Launchpad update, Specifications and proofs", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
     contribute: []
 
   - id: explainable-crypto
@@ -421,45 +416,6 @@ projects:
       - {type: docs, title: "ETH Zurich Network Security Group: SCION research", url: "https://netsec.ethz.ch/research/"}
     contribute: []
 
-  - id: types-llm-agents
-    name: Types for LLM agents
-    short: "Types for agents"
-    group: Formal Methods
-    themes: [Research]
-    outputs: [Code]
-    status: planned
-    volunteers: true
-    people: []
-    summary: >-
-      Using type systems to constrain what LLM agents can do. Planned.
-    repos: []
-    materials:
-      - {type: talk, title: "Nik Swamy: Agentic Proof-oriented Programming", url: "/2026/04/03/nik-swamy-agentic-proof-oriented-programming.html"}
-      - {type: slides, title: "Agentic Proof-oriented Programming slides", url: "/assets/slides/nik-swamy-agentic-proof-oriented-programming.pdf"}
-      - {type: paper, title: "Proofs Promptly (ICFP 2026)", url: "https://doi.org/10.1145/3828709"}
-      - {type: docs, title: "proof-copilot", url: "https://github.com/FStarLang/proof-copilot"}
-    contribute: []
-
-  - id: bluespec-lean
-    name: Verifying Bluespec designs in Lean
-    short: "Bluespec in Lean"
-    group: Security
-    themes: [Research]
-    outputs: [Code]
-    status: planned
-    volunteers: true
-    people: []
-    summary: >-
-      Verifying hardware designs written in Bluespec SystemVerilog using Lean. Planned.
-    repos: []
-    materials:
-      - {type: talk, title: "Rishiyur Nikhil: Property Based Testing to Verify Pipelined CPU Hardware", url: "/2026/04/09/rishiyur-nikhil-property-based-testing-pipelined-cpu.html"}
-      - {type: docs, title: "Learn Bluespec and RISC-V Design", url: "https://github.com/rsnikhil/Learn_Bluespec_and_RISCV_Design"}
-      - {type: docs, title: "Bluespec compiler (bsc)", url: "https://github.com/B-Lang-org/bsc"}
-      - {type: docs, title: "Kami", url: "https://github.com/mit-plv/kami"}
-      - {type: docs, title: "Koika", url: "https://github.com/mit-plv/koika"}
-    contribute: []
-
   - id: fides
     name: "FIDES: compartments for OCaml and C"
     short: "FIDES"
@@ -481,7 +437,7 @@ projects:
       - {name: fplaunchpad/fides_formalisation, url: "https://github.com/fplaunchpad/fides_formalisation"}
     materials:
       - {type: paper, title: "FIDES: End-to-end Compartments for Mixed-language Systems (AsiaCCS 2026)", url: "https://kcsrk.info/papers/fides_asiaccs_2026.pdf", ours: true}
-      - {type: blog, title: "FP Launchpad update, Mixed-language security", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
+      - {type: news, title: "FP Launchpad update, Mixed-language security", url: "/blog/2026-09-fp-launchpad-update/", ours: true}
       - {type: docs, title: "FIDES-Docker README (hands-on demo)", url: "https://github.com/fplaunchpad/FIDES-Docker"}
     contribute: []
 
@@ -490,7 +446,7 @@ projects:
     short: "OxCaml crypto"
     group: Security
     themes: [Research, Development (Open Source)]
-    outputs: [Code, Publications, Events]
+    outputs: [Code, Publications]
     status: active
     volunteers: true
     people:
@@ -503,9 +459,6 @@ projects:
     materials:
       - {type: report, title: "Performance Engineering of Cryptographic Primitives in OCaml and OxCaml", url: "https://github.com/fplaunchpad/OxCaml-Crypto/blob/main/report/Performance_Engineering_of_Cryptographic_Primitives_in_OCaml_and_OxCaml.pdf", ours: true}
       - {type: docs, title: "manifesto.md (research question and method)", url: "https://github.com/fplaunchpad/oxcaml-crypto-study/blob/main/manifesto.md"}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part I", url: "https://www.youtube.com/watch?v=4bGWg3liqZU", ours: true}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part II", url: "https://www.youtube.com/watch?v=Fyoz4QYAd9A", ours: true}
-      - {type: video, title: "Introduction to Modes in OxCaml, Part III", url: "https://www.youtube.com/watch?v=IoD15o7QpcI", ours: true}
       - {type: docs, title: "OxCaml documentation", url: "https://oxcaml.org/"}
       - {type: docs, title: "oxcaml-crypto-study README (setup and tests)", url: "https://github.com/fplaunchpad/oxcaml-crypto-study#readme"}
       - {type: docs, title: "cryptokit (C-backed reference library)", url: "https://github.com/xavierleroy/cryptokit"}
@@ -516,7 +469,7 @@ projects:
     short: "OxCaml IFC"
     group: Security
     themes: [Research]
-    outputs: [Code, Events]
+    outputs: [Events]
     status: paused
     volunteers: true
     people: []
@@ -524,6 +477,9 @@ projects:
       Tracking sensitive information through OxCaml programs with types. Paused for now.
     repos: []
     materials:
+      - {type: video, title: "Introduction to Modes in OxCaml, Part I", url: "https://www.youtube.com/watch?v=4bGWg3liqZU", ours: true}
+      - {type: video, title: "Introduction to Modes in OxCaml, Part II", url: "https://www.youtube.com/watch?v=Fyoz4QYAd9A", ours: true}
+      - {type: video, title: "Introduction to Modes in OxCaml, Part III", url: "https://www.youtube.com/watch?v=IoD15o7QpcI", ours: true}
       - {type: slides, title: "Modes in OxCaml talk slides", url: "https://github.com/fplaunchpad/oxcaml-talk", ours: true}
       - {type: docs, title: "Cocoon: static IFC in Rust", url: "https://github.com/PLaSSticity/Cocoon-implementation"}
     contribute: []
@@ -569,6 +525,8 @@ projects:
     volunteers: true
     people:
       - {name: S Naveen, role: Exchange student, url: "https://github.com/Sajjan-Naveen-87"}
+      - {name: Kaustubh M, role: Fellow, url: "https://kaustubh.page"}
+      - {name: Smayan Agarwal, role: Fellow, url: "https://github.com/SmayanAgarwal"}
     summary: >-
       New features for CoRE Stack, the environmental planning platform built by Prof. Aaditeshwar Seth's team at IIT Delhi: a biodiversity layer from GBIF data, and a Docker setup that runs personal test copies of CoRE Stack side by side.
     repos:
@@ -599,7 +557,6 @@ projects:
     repos:
       - {name: ucam-eo/geotessera, url: "https://github.com/ucam-eo/geotessera"}
       - {name: fplaunchpad/x-ocaml, url: "https://github.com/fplaunchpad/x-ocaml"}
-      - {name: fplaunchpad/tessera-interactive-map, url: "https://github.com/fplaunchpad/tessera-interactive-map"}
     materials:
       - {type: blog, title: "TESSERA wins the OpenUK software of the year award", url: "https://anil.recoil.org/notes/openuk-tessera-award"}
       - {type: docs, title: "geotessera examples", url: "https://github.com/ucam-eo/geotessera-examples"}
@@ -662,7 +619,7 @@ projects:
     short: "Workshops"
     group: Pedagogy
     themes: [Education and Training]
-    outputs: [Publications, Events, Courses]
+    outputs: [Events, Courses]
     status: paused
     volunteers: true
     people:
@@ -675,7 +632,7 @@ projects:
       - {name: fplaunchpad/IndiaFOSS_OCaml_workshop_2026, url: "https://github.com/fplaunchpad/IndiaFOSS_OCaml_workshop_2026"}
     materials:
       - {type: course, title: "Fun and Profit with OCaml (live workshop)", url: "/indiafoss-2026-ocaml-workshop/", ours: true}
-      - {type: blog, title: "Community post, workshop section", url: "/blog/2026-11-fp-launchpad-in-the-community/#the-workshop", ours: true}
+      - {type: news, title: "Community post, workshop section", url: "/blog/2026-11-fp-launchpad-in-the-community/#the-workshop", ours: true}
       - {type: docs, title: "IndiaFOSS 2026 page", url: "/indiafoss-2026/"}
       - {type: book, title: "Real World OCaml", url: "https://dev.realworldocaml.org/guided-tour.html"}
       - {type: book, title: "CS3110 textbook", url: "https://cs3110.github.io/textbook/chapters/basics/intro.html"}
@@ -686,7 +643,7 @@ projects:
     short: "DSCheck"
     group: Concurrency
     themes: [Development (Open Source), Education and Training]
-    outputs: [Code, Publications, Courses]
+    outputs: [Code, Courses]
     status: paused
     volunteers: true
     people:
@@ -697,7 +654,7 @@ projects:
       - {name: ocaml-multicore/dscheck, url: "https://github.com/ocaml-multicore/dscheck"}
       - {name: fplaunchpad/cs6868_s26, url: "https://github.com/fplaunchpad/cs6868_s26"}
     materials:
-      - {type: blog, title: "What the interns built, DSCheck section", url: "/blog/what-the-interns-built/", ours: true}
+      - {type: news, title: "What the interns built, DSCheck section", url: "/blog/what-the-interns-built/", ours: true}
       - {type: paper, title: "Flanagan and Godefroid, Dynamic Partial-Order Reduction (POPL 2005)", url: "https://users.soe.ucsc.edu/~cormac/papers/popl05.pdf"}
       - {type: docs, title: "DSCheck README", url: "https://github.com/ocaml-multicore/dscheck#readme"}
       - {type: docs, title: "DSCheck tests", url: "https://github.com/ocaml-multicore/dscheck/tree/main/tests"}
@@ -714,7 +671,7 @@ projects:
     short: "Learn2Lean"
     group: Pedagogy
     themes: [Education and Training]
-    outputs: [Code, Publications, Events, Courses]
+    outputs: [Code, Events, Courses]
     status: paused
     volunteers: true
     people: []
@@ -724,7 +681,7 @@ projects:
       - {name: fplaunchpad/Learn2Lean, url: "https://github.com/fplaunchpad/Learn2Lean"}
     materials:
       - {type: book, title: "Learn2Lean web book", url: "https://unordinary19.github.io/Lean_formalization/", ours: true}
-      - {type: blog, title: "What the interns built, Learn2Lean section", url: "/blog/what-the-interns-built/", ours: true}
+      - {type: news, title: "What the interns built, Learn2Lean section", url: "/blog/what-the-interns-built/", ours: true}
       - {type: talk, title: "IndiaFOSS 2026 talk: Long Division Has a Proof", url: "https://fossunited.org/c/indiafoss/2026/cfp/9qjtkvb2gi", ours: true}
       - {type: book, title: "Natural Number Game", url: "https://adam.math.hhu.de/#/g/hhu-adam/NNG4"}
       - {type: book, title: "Mechanics of Proof", url: "https://hrmacbeth.github.io/math2001/"}
@@ -735,7 +692,7 @@ projects:
     short: "Fellowship"
     group: Community
     themes: [Community and Mentorship]
-    outputs: [Publications, Fellowships and Mentorship]
+    outputs: [Fellowships and Mentorship]
     status: active
     volunteers: false
     people: []
@@ -743,7 +700,7 @@ projects:
       Two fully funded years of systems and functional programming research at IIT Madras for recent graduates; the fellows work on the projects above.
     repos: []
     materials:
-      - {type: blog, title: "Applications open: Cohort 2", url: "/2026/09/24/applications-open-post-bacc-fellowship-cohort-2.html", ours: true}
+      - {type: news, title: "Applications open: Cohort 2", url: "/2026/09/24/applications-open-post-bacc-fellowship-cohort-2.html", ours: true}
     contribute: []
 
   - id: volunteer-programme
@@ -751,7 +708,7 @@ projects:
     short: "Volunteers"
     group: Community
     themes: [Community and Mentorship, Development (Open Source)]
-    outputs: [Fellowships and Mentorship, Code]
+    outputs: [Fellowships and Mentorship]
     status: active
     volunteers: false
     people: []
@@ -768,7 +725,7 @@ projects:
     short: "Events"
     group: Community
     themes: [Community and Mentorship]
-    outputs: [Publications, Events]
+    outputs: [Events]
     status: active
     volunteers: false
     people: []
@@ -776,6 +733,6 @@ projects:
       Talks, workshops and booths at community conferences such as IndiaFOSS and IICT, hackathon sponsorships, and FUN OCaml, which we host in Bengaluru on 25 and 26 January 2027.
     repos: []
     materials:
-      - {type: blog, title: "FP Launchpad in the community, September to November 2026", url: "/blog/2026-11-fp-launchpad-in-the-community/", ours: true}
+      - {type: news, title: "FP Launchpad in the community, September to November 2026", url: "/blog/2026-11-fp-launchpad-in-the-community/", ours: true}
       - {type: talk, title: "FUN OCaml 2027, Bengaluru", url: "https://fun-ocaml.com/", ours: true}
     contribute: []
