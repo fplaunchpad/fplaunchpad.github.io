@@ -179,7 +179,21 @@
       "lectures": 3,
       "summary": "Runtime-system design and JIT optimisation, connecting program analysis to precise, efficient, and sound execution.",
       "abstract": "Just-in-time (JIT) compilers offer novel ways to optimize programs based on their execution profile and have found significant usage in languages with managed runtimes. However, as JIT compilation directly affects the execution time of a program, precision-enhancement techniques from the static-analysis world seldom find way into these otherwise powerful systems. Under this backdrop, we would first understand how modern JIT compilers optimize code, in tiered runtime systems, using examples of program analysis aimed at enabling stack allocation of heap objects in Java. We would then understand techniques to not only allocate a large number of objects on stack (leading to reduced garbage collection and improved performance), but to also handle challenges posed by possible dynamism in real-world Java Virtual Machines. In particular, we would talk about AOT-analysis guided optimistic stack allocation, as well as the usage of speculative JIT information in improving the precision of statically computed results. All parts of the story would be bound by the over-arching goal of maintaining precision and efficiency, while being sound, during program execution.",
-      "setup": "Install OpenJDK on your laptop. Any version is suitable for this module."
+      "setup": "Install OpenJDK on your laptop. Any version is suitable for this module.",
+      "resources": [
+        {
+          "label": "Lecture 1 slides (PDF)",
+          "url": "/assets/slides/runtime-systems-lecture-1.pdf"
+        },
+        {
+          "label": "Lecture 2 slides (PDF)",
+          "url": "/assets/slides/runtime-systems-lecture-2.pdf"
+        },
+        {
+          "label": "Lecture 3 slides (PDF)",
+          "url": "/assets/slides/runtime-systems-lecture-3.pdf"
+        }
+      ]
     }
   ],
   "days": [
