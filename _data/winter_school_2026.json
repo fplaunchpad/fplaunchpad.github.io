@@ -55,15 +55,15 @@
       ],
       "videos": [
         {
-          "label": "Lecture 1 (Day 1, 7 Dec)",
+          "label": "Lecture 1 · Day 1, 7 Dec",
           "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=225s"
         },
         {
-          "label": "Lecture 3 (Day 2, 8 Dec)",
+          "label": "Lecture 3 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=24410s"
         },
         {
-          "label": "Lecture 4 (Day 3, 9 Dec)",
+          "label": "Lecture 4 · Day 3, 9 Dec",
           "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=555s"
         }
       ]
@@ -96,19 +96,19 @@
       ],
       "videos": [
         {
-          "label": "Lecture 1 (Day 2, 8 Dec)",
+          "label": "Lecture 1 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=0s"
         },
         {
-          "label": "Lecture 2 (Day 2, 8 Dec)",
+          "label": "Lecture 2 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=17660s"
         },
         {
-          "label": "Lecture 3 (Day 3, 9 Dec)",
+          "label": "Lecture 3 · Day 3, 9 Dec",
           "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=7215s"
         },
         {
-          "label": "Lecture 4 (Day 3, 9 Dec)",
+          "label": "Lecture 4 · Day 3, 9 Dec",
           "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=25625s"
         }
       ]
@@ -141,11 +141,11 @@
       ],
       "videos": [
         {
-          "label": "Lecture 1 (Day 4, 10 Dec)",
+          "label": "Lecture 1 · Day 4, 10 Dec",
           "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=475s"
         },
         {
-          "label": "Lecture 2 (Day 4, 10 Dec)",
+          "label": "Lecture 2 · Day 4, 10 Dec",
           "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=17995s"
         }
       ]
@@ -190,11 +190,11 @@
       ],
       "videos": [
         {
-          "label": "Lecture 1 (Day 3, 9 Dec)",
+          "label": "Lecture 1 · Day 3, 9 Dec",
           "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=18210s"
         },
         {
-          "label": "Lecture 2 (Day 4, 10 Dec)",
+          "label": "Lecture 2 · Day 4, 10 Dec",
           "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=7035s"
         }
       ]
@@ -219,7 +219,7 @@
       ],
       "videos": [
         {
-          "label": "Lecture 3 (Day 2, 8 Dec)",
+          "label": "Lecture 3 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=6560s"
         }
       ]
@@ -254,7 +254,7 @@
       ],
       "videos": [
         {
-          "label": "Lecture 1 (Day 4, 10 Dec)",
+          "label": "Lecture 1 · Day 4, 10 Dec",
           "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=24990s"
         }
       ]

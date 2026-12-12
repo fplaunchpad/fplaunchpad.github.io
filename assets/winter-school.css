@@ -15,6 +15,13 @@
 .school-module h3 { margin-bottom: 6px; }
 .school-module-meta { color: #666; font-size: .8rem; margin-bottom: 6px; }
 .school-speaker { font-weight: 600; font-size: .95rem; }
+.school-module + .school-module { border-top: 1px solid #ddd; padding-top: 24px; }
+.school-materials { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 28px; margin-top: 14px; padding: 14px 18px; border-radius: 6px; }
+.school-materials h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: #333; margin: 0 0 8px; }
+.school-materials ul { list-style: none; margin: 0; padding: 0; }
+.school-materials li { margin: 0 0 6px; padding-left: 1.4em; text-indent: -1.4em; }
+.school-videos li::before { content: "\25B6"; display: inline-block; width: 1.4em; text-indent: 0; font-size: .75em; color: #c00; }
+.school-resources li::before { content: "\1F4C4"; display: inline-block; width: 1.4em; text-indent: 0; font-size: .85em; }
 .school-swatch { display: inline-block; width: .8em; height: .8em; margin-right: .4em; border: 1px solid #bbb; }
 .school-timetable { table-layout: fixed; font-size: .85rem; color: #202124; }
 .winter-school .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
