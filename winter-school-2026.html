@@ -90,6 +90,10 @@ image:
         {% endif %}
         {% if module.prerequisites %}<p>{{ module.prerequisites }}</p>{% endif %}
         {% if module.setup %}<p>{{ module.setup }}{% if module.id == 'rocq' %} See the <a href="https://rocq-prover.org/install">Rocq installation instructions</a>.{% endif %}</p>{% endif %}
+        {% if module.videos %}
+        <p>Lecture recordings (links open the day's livestream at the start of the lecture):</p>
+        <ul>{% for video in module.videos %}<li><a href="{{ video.url }}">{{ video.label }}</a></li>{% endfor %}</ul>
+        {% endif %}
         {% if module.resources %}
         <p>Further reading:</p>
         <ul>{% for resource in module.resources %}{% unless resource.url == 'https://rocq-prover.org/install' %}<li><a href="{{ resource.url }}">{{ resource.label }}</a></li>{% endunless %}{% endfor %}</ul>
