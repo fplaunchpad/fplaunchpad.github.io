@@ -52,6 +52,20 @@
           "label": "Software Foundations: Programming Language Foundations",
           "url": "https://softwarefoundations.cis.upenn.edu/plf-current/"
         }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 1 (Day 1, 7 Dec)",
+          "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=225s"
+        },
+        {
+          "label": "Lecture 3 (Day 2, 8 Dec)",
+          "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=24410s"
+        },
+        {
+          "label": "Lecture 4 (Day 3, 9 Dec)",
+          "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=555s"
+        }
       ]
     },
     {
@@ -79,6 +93,24 @@
           "label": "Lecture slides and exercises",
           "url": "https://drive.google.com/drive/folders/1tQghWevkDXNoSX9tVG8d-IopwIQCW-tw"
         }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 1 (Day 2, 8 Dec)",
+          "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=0s"
+        },
+        {
+          "label": "Lecture 2 (Day 2, 8 Dec)",
+          "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=17660s"
+        },
+        {
+          "label": "Lecture 3 (Day 3, 9 Dec)",
+          "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=7215s"
+        },
+        {
+          "label": "Lecture 4 (Day 3, 9 Dec)",
+          "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=25625s"
+        }
       ]
     },
     {
@@ -105,6 +137,16 @@
         {
           "label": "Lecture 3 slides (PDF)",
           "url": "/assets/slides/security-protocols-lecture-3.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 1 (Day 4, 10 Dec)",
+          "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=475s"
+        },
+        {
+          "label": "Lecture 2 (Day 4, 10 Dec)",
+          "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=17995s"
         }
       ]
     },
@@ -145,6 +187,16 @@
           "label": "VeriFast repository and installation instructions",
           "url": "https://github.com/verifast/verifast"
         }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 1 (Day 3, 9 Dec)",
+          "url": "https://www.youtube.com/watch?v=xqN2LCYHIT8&t=18210s"
+        },
+        {
+          "label": "Lecture 2 (Day 4, 10 Dec)",
+          "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=7035s"
+        }
       ]
     },
     {
@@ -163,6 +215,12 @@
         {
           "label": "Lecture slides with references (PDF)",
           "url": "/assets/slides/ebpf-abstract-interpretation-with-references.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 3 (Day 2, 8 Dec)",
+          "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=6560s"
         }
       ]
     },
@@ -192,6 +250,12 @@
         {
           "label": "Lecture 3 slides (PDF)",
           "url": "/assets/slides/runtime-systems-lecture-3.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "label": "Lecture 1 (Day 4, 10 Dec)",
+          "url": "https://www.youtube.com/watch?v=yP6ikVwoHmg&t=24990s"
         }
       ]
     }
