@@ -59,6 +59,10 @@
           "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=225s"
         },
         {
+          "label": "Lecture 2 · Day 1, 7 Dec",
+          "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=17700s"
+        },
+        {
           "label": "Lecture 3 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=24410s"
         },
@@ -226,6 +230,14 @@
         }
       ],
       "videos": [
+        {
+          "label": "Lecture 1 · Day 1, 7 Dec",
+          "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=6480s"
+        },
+        {
+          "label": "Lecture 2 · Day 1, 7 Dec",
+          "url": "https://www.youtube.com/watch?v=zwv9Mpkr2gI&t=24260s"
+        },
         {
           "label": "Lecture 3 · Day 2, 8 Dec",
           "url": "https://www.youtube.com/watch?v=prPcZ91rFPY&t=6560s"
