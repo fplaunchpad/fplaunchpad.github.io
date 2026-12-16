@@ -5,7 +5,6 @@ date: 2026-12-10
 author: FP Launchpad
 permalink: /blog/2026-12-research-update/
 published: true
-unlisted: true
 blurb: >-
   A guide to FP Launchpad's projects for people who want to contribute:
   verified garbage collectors, OCaml runtimes, replicated data types,
